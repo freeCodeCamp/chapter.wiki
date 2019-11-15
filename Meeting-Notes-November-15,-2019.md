@@ -17,10 +17,6 @@ Before you dive into the notes, please make sure you have read the following:
 * [Vivek Agrawal](https://github.com/vkweb)
 * [Timmy Chen](https://github.com/timmyichen)
 
+## Prompting Chapter 
 
-#47
-
-## Since the Last Meeting
-
-Quincy went on [The Changelog podcast to talk about Chapter](https://changelog.com/podcast/195). They should publish the interview in the next few weeks.This will further raise awareness of this project, and may inspire more organizations to try out Chapter once our MVP is ready. 
-Quincy went on . They should publish the interview in the next few weeks.This will further raise awareness of this project, and may inspire more organizations to try out Chapter once our MVP is ready. 
+Quincy went on [The Changelog podcast to talk about Chapter](https://changelog.com/podcast/195). They should publish the interview in the next few weeks. This will further raise awareness of this project, and may inspire more organizations to try out Chapter once our MVP is ready. 
