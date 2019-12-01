@@ -27,12 +27,13 @@ Quincy confirmed the lower attendance after the initial burst is normal.  Also, 
 * Jim shared the [Wiki section](https://github.com/freeCodeCamp/chapter/wiki) and Quincy confirmed [the Vision](https://github.com/freeCodeCamp/chapter/wiki/Vision) should live here.
 * Reviewed the [Project page](https://github.com/freeCodeCamp/chapter/projects/1)
 * There is no active work on user stories since we’re still laying groundwork on the technical side
-## TypeORM
+## TypeORM / Tooling
 * Fran is writing docs on migrations and models and how to convert from TypeScript to Javascript.
 * ankorGH is going to take over [#162](https://github.com/freecodecamp/chapter/issues/162).
 * Fran is going to pick a popular style guide to work with eslint. There will be other style issues, like import.
 * Quincy suggested we fix style issues instead of trying to enforce style edge-cases if it’s going to reduce contributions.
 * Fran will add seeds.
+* Fran is controlling the critical path on tooling and Quincy will work with him to move that forward.
 
 ## Review of Other Pull Requests and Issues
 * [#146](https://github.com/freecodecamp/chapter/issues/146) on NodeMailer and #253 API schema were assigned to Vaibhav
@@ -42,7 +43,9 @@ Quincy confirmed the lower attendance after the initial burst is normal.  Also, 
 * [#12](https://github.com/freecodecamp/chapter/issues/12) Documentation, Quincy asked Madalana and Jim to help move this along
 * [#47](https://github.com/freecodecamp/chapter/issues/47) Roadmap closed in favor of the Github Project board
 * [#254](https://github.com/freecodecamp/chapter/issues/254) DB Schema User Types Fran will break the issue into MVP user stories
-* [#255](https://github.com/freecodecamp/chapter/issues/255) Narrowing Scope of First Steps - Quincy suggested working the tasks into existing user stories (Design and Front end) and API . He added columns to the project board to match these topic areas.
+
+## Breaking Issues into Smaller, More Manageable Pieces
+* [#255](https://github.com/freecodecamp/chapter/issues/255) Narrowing Scope of First Steps - Quincy suggested duplicating existing user stories as they related to "Documentation and Copy", API, and User Interface (UI) . He added columns to the project board to match these topic areas.
 * As an example, Quincy broke down the Documentation into more granular issues [#260](https://github.com/freecodecamp/chapter/issues/260), [#261](https://github.com/freecodecamp/chapter/issues/261), [#262](https://github.com/freecodecamp/chapter/issues/262), [#263](https://github.com/freecodecamp/chapter/issues/263)
 * API documentation is created programmatically.  Fran suggested a programmatic GitHub page that gets created upon git push.
 * Quincy split user story [#95](https://github.com/freecodecamp/chapter/issues/95) into two issues, one for API work and one for [#264](https://github.com/freecodecamp/chapter/issues/264) UI.
@@ -50,8 +53,8 @@ Quincy suggested that loosely coupled issues that one person can accomplish with
 * Nikhil described using epics, stories, and tasks and utilizing Git branches and sub-branches as a way to manage larger software
 * Quincy suggested we keep things simple and focus on having front-end and back-end
 * Nikhil has free-time and will take on some of the new issues created by Quincy.
-* Fran is controlling the critical path and Quincy will work with him to move that forward
+* More [details about the more granular issues were shared by Quincy](https://github.com/freeCodeCamp/chapter/issues/255#issuecomment-560022873) after the meeting.
 
 ## Next Meeting
 * Your homework: [Listen to the Changelog podcast where Quincy talks about - among other things - Chapter](https://changelog.com/news/five-years-of-freecodecamp-agbD)
-* Next meeting is set at Dec 15, 2019 2:00PM – 3:30PM Eastern Time - New York
+* Next meeting is set at Dec 15, 2019 2:00PM – 3:00PM+ Eastern Time - New York
