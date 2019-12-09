@@ -56,5 +56,5 @@ Quincy suggested that loosely coupled issues that one person can accomplish with
 * More [details about the more granular issues were shared by Quincy](https://github.com/freeCodeCamp/chapter/issues/255#issuecomment-560022873) after the meeting.
 
 ## Next Meeting
-* Your homework: [Listen to the Changelog podcast where Quincy talks about - among other things - Chapter](https://changelog.com/news/five-years-of-freecodecamp-agbD)
+* Your homework: [Listen to the Changelog podcast where Quincy talks about - among other things - Chapter](https://changelog.com/podcast/369#t=1:17:27) Chapter conversation starts at 1:17:27
 * Next meeting is set at Dec 15, 2019 2:00PM – 3:00PM+ Eastern Time - New York
