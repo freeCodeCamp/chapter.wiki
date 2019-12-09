@@ -38,7 +38,7 @@ Quincy lead through the open issues and PRs to see about closing these or assign
     - Hooks are believed to be more performant, cleaner / shorter, and more readable.
     - Material UI has transition to 100% hooks
     - Class components can still be used if hooks aren't performant enough, or if there's another reason to avoid hooks.
-    - Nikhil said we also need to decide on [useSelector or useDispatch, as raised by Zeko369]().
+    - Nikhil said we also need to decide on [useSelector or useDispatch, as raised by Zeko369](https://github.com/freeCodeCamp/chapter/pull/166#pullrequestreview-315887129).
     - Timmy Chen shared [#123](https://github.com/freeCodeCamp/chapter/issues/123) which confirmed the support of hooks
     - Jacob Bogers said React hooks also improves some flicker effects
     - Quincy put a call for a vote from those who have a technical opinion and Hooks got all the votes as the default pattern.
