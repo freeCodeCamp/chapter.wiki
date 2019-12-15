@@ -27,7 +27,8 @@ Before you dive into the notes, please make sure you have read the following:
 * We took a vote and agreed to use on a npm Swagger linter package, such as [Swagger UI Express](https://www.npmjs.com/package/swagger-ui-express), running on local node server. This was assigned to Nikhil.
 
 ## Review of Other Pull Requests and Issues
-* The [HTML rendering issue](https://github.com/freeCodeCamp/chapter/issues/290) was closed. Quincy suggested plain-text emails are easier to create, support, and have better open rates.
+* There are no new [Figma mockups](https://www.figma.com/proto/q7DikyL3N0c4CUWxHNa97i/Chapter-Prototype?node-id=1%3A2&scaling=scale-down), but some of the designers should be freed up over the holiday break.
+The [HTML rendering issue](https://github.com/freeCodeCamp/chapter/issues/290) was closed. Quincy suggested plain-text emails are easier to create, support, and have better open rates.
 * [#114](https://github.com/freeCodeCamp/chapter/issues/114) was closed in favor of the existing individual [UI specific issues](https://github.com/freeCodeCamp/chapter/labels/UI%2FUX).
 * [#255](https://github.com/freeCodeCamp/chapter/issues/255)
     * Timmy was concerned about laying out basic tasks which don’t necessarily have as many blockers or dependencies. 
@@ -48,7 +49,7 @@ Before you dive into the notes, please make sure you have read the following:
 * It was suggested we continue thinking through the user flows, empathize with the user, and “get something down on paper” and share something on the related Github issue(s).
 * Sharing our ideas, mockups, drawings, or anything that inspires more conversations is more immediately valuable than codifying process and tools. Though, everyone is welcome to use the tools that allow them to get their ideas out in the open.
 * If / as tools or processes prove to be helpful then we'll adopt the ones that work for this project.
-* Examples of recent conversations which have helped to quickly move along UI issues and provide a basic for more detail-focused mockups:    
+* Examples of recent conversations which have helped to quickly move along UI issues and provide a basic for more detail-focused mockups, like the [initial Figma mockup](https://www.figma.com/proto/q7DikyL3N0c4CUWxHNa97i/Chapter-Prototype?node-id=1%3A2&scaling=scale-down):    
     * [#107](https://github.com/freeCodeCamp/chapter/issues/107) - decisions were made on missing fields in the schema and how to account for event vs chapter notifications 
     * [#274](https://github.com/freeCodeCamp/chapter/issues/274) - productive conversation about which UI elements to use for subscribing or unsubscribing
 * [#253](https://github.com/freeCodeCamp/chapter/pull/253) - Nikhil will review the Swagger-related changes.
