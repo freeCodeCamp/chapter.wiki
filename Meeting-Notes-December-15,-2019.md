@@ -47,8 +47,8 @@ Before you dive into the notes, please make sure you have read the following:
 * Jonathan suggested having the designers think through the user flows and come up with complete ideas on their own personal accounts and then share these on the issues.
 * It was suggested we continue thinking through the user flows, empathize with the user, and “get something down on paper” and share something on the related Github issue(s).
 * Sharing our ideas, mockups, drawings, or anything that inspires more conversations is more immediately valuable than codifying process and tools. Though, everyone is welcome to use the tools that allow them to get their ideas out in the open.
-If / as tools or processes prove to be helpful then we’ll adopt the ones that work for this project.
-* Examples of recent conversations which have helped to quikcly move along UI issues and provide a basic for detail focused mockups:    
+* If / as tools or processes prove to be helpful then we’ll adopt the ones that work for this project.
+* Examples of recent conversations which have helped to quickly move along UI issues and provide a basic for detail focused mockups:    
     * [#107](https://github.com/freeCodeCamp/chapter/issues/107) - decisions were made on missing fields in the schema and how to account for event vs chapter notifications 
     * [#274](https://github.com/freeCodeCamp/chapter/issues/274) - productive conversation about which UI elements to use for subscribing or unsubscribing
 * [#253](https://github.com/freeCodeCamp/chapter/pull/253) - Nikhil will review the Swagger-related changes.
