@@ -60,7 +60,7 @@ This makes it easy for participants to understand the subchapters and where they
 
 Your organizers can help customize your chapters and add details for local events. 
 
-Each chapter can have as many organizers as you want. Each leader can add their own title, bio, social media links, and contact information.
+Each chapter can have as many organizers as you want. Each organizer can add their own title, bio, social media links, and contact information.
 
 ## Step 4: Organizers can add local events
 
