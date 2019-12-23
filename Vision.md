@@ -56,13 +56,13 @@ Each chapter can have sub-chapters. For example, your California chapter might h
 
 This makes it easy for participants to understand the subchapters and where they fit into your larger organization. It also makes it easy to invite the right people to larger regional events.
 
-## Step 3: Add leaders
+## Step 3: Add Organizers
 
-Your leaders can help customize your chapters and add details for local events. 
+Your organizers can help customize your chapters and add details for local events. 
 
-Each chapter can have as many leaders as you want. Each leader can add their own title, bio, social media links, and contact information.
+Each chapter can have as many organizers as you want. Each leader can add their own title, bio, social media links, and contact information.
 
-## Step 4: Leaders can add local events
+## Step 4: Organizers can add local events
 
 Each of your chapters has its own events calendar. You can set up an event in seconds. Just add a name, time, location, and any special instructions you have for participants.
 
@@ -78,7 +78,7 @@ When a participant registers for a chapter's events, they can get added to that 
 
 Chapter will send out emails to people when they register, when they RVSP for events. It will also remind them of upcoming events they've registered for.
 
-You can grant leaders the ability to send emails to their chapter's participants as well.
+You can grant organizers the ability to send emails to their chapter's participants as well.
 
 You can configure all of this. And you have full access to the mailing lists and the full database. 
 
