@@ -1,0 +1,8 @@
+[_Chapter's_ Vision](https://github.com/freeCodeCamp/chapter/wiki/Vision)
+
+Meeting Notes
+* [January 25, 2020](https://github.com/freeCodeCamp/chapter/wiki/Meeting-Notes-January-25,-2020)
+* [December 15, 2019](https://github.com/freeCodeCamp/chapter/wiki/Meeting-Notes-December-15,-2019)
+* [November 30, 2019](https://github.com/freeCodeCamp/chapter/wiki/Meeting-Notes-November-30,-2019)
+* [November 15, 2019](https://github.com/freeCodeCamp/chapter/wiki/Meeting-Notes-November-15,-2019)
+* [October 20, 2019](https://github.com/freeCodeCamp/chapter/wiki/Meeting-Notes-October-20,-2019)
