@@ -28,7 +28,7 @@ Before you dive into the notes, please make sure you have read the following:
     * [Member / Participant Figma Flow](https://www.figma.com/proto/ehgBfxoLKrlSZH0uftD6dA/Chapter-Trial?node-id=5%3A0&scaling=scale-down-width)
     * [Organizer Figma Flow](https://www.figma.com/proto/ehgBfxoLKrlSZH0uftD6dA/Chapter-Trial?node-id=30%3A59&viewport=774%2C253%2C0.21694615483283997&scaling=scale-down-width)
     * [Admin Figma Flow](https://www.figma.com/proto/ehgBfxoLKrlSZH0uftD6dA/Chapter-Trial?node-id=65%3A356&viewport=774%2C253%2C0.21694615483283997&scaling=scale-down-width)
-* [**Anyone can / should login to Figma to leave comments on Ayotomide's workflows**](https://www.figma.com/file/ehgBfxoLKrlSZH0uftD6dA/Chapter-Trial?node-id=30%3A59)
+* **Anyone can / should login to Figma to leave comments on Ayotomide's workflows** by clicking the links above and using the "Comment" icon in the top-left corner to drop a comment. Click on an existing comment to add a reply
 * A question was raised on if the _organizer_ can create new _chapters_. [Based on prior conversations on Github](https://github.com/freeCodeCamp/chapter/issues/296) about the _admin_ role, we agreed for MVP that only the _admin_ can create / approve a _chapter_.
 * Post-MVP we might add the ability to request a new _chapter_. Or, the _admin_ may be able to provide permission for an _organizer_ to create new _chapters_. Again, any of this would be post-MVP.
 * Quincy asked for volunteers to create a set of plain HTML pages with the controllers and views.  Fran Zeko, Vaibhav Singh, Timmy Chen, and Bakhtiiar Muzakparov volunteered to work on this step and build out these pages in parallel.
