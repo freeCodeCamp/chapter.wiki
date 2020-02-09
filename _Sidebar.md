@@ -1,9 +1,10 @@
 ### Documentation Topics
 
-[_Chapter's_ Vision](https://github.com/freeCodeCamp/chapter/wiki/Vision)
-[Administrator FAQs](https://github.com/freeCodeCamp/chapter/wiki/Administrator-FAQs)
+* [_Chapter's_ Vision](https://github.com/freeCodeCamp/chapter/wiki/Vision)
+* [_Administrator_ FAQs](https://github.com/freeCodeCamp/chapter/wiki/Administrator-FAQs)
 
-**Meeting Notes**
+### Meeting Notes
+* [February 9, 2020](https://github.com/freeCodeCamp/chapter/wiki/Meeting-Notes-February-9,-2020)
 * [January 25, 2020](https://github.com/freeCodeCamp/chapter/wiki/Meeting-Notes-January-25,-2020)
 * [December 15, 2019](https://github.com/freeCodeCamp/chapter/wiki/Meeting-Notes-December-15,-2019)
 * [November 30, 2019](https://github.com/freeCodeCamp/chapter/wiki/Meeting-Notes-November-30,-2019)
