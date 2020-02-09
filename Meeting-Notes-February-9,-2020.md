@@ -37,7 +37,7 @@ Before you dive into the notes, please make sure you have read the following:
 
 ## Additional Designs
 * [Jonathan Seubert’s Figma](https://www.figma.com/proto/kJ9eAzekO17ZDVh7BiGHD6/Chapter-Prototype?node-id=90%3A160&scaling=min-zoom)
-* [Madalena’s landing page](https://xd.adobe.com/view/654cab02-9050-433c-52a1-935d7709019c-137d/)
+* [Madalena’s landing page - on Discord #random Channel](https://cdn.discordapp.com/attachments/646079195277164588/676177241092128803/landing_page.pdf)
 ## Administrator FAQS
 [Jim stubbed out Administrator FAQs](https://github.com/freeCodeCamp/chapter/wiki/Administrator-FAQs)
 ## Next Meeting
