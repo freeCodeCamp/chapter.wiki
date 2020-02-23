@@ -6,6 +6,7 @@ Before you dive into the notes, please make sure you have read the following:
 * Project Lead: [Quincy Larson](https://github.com/quincylarson)
 * [Kothai Krishnasamy](https://github.com/Kot)
 * [Fran Zekan](https://github.com/Zeko369)
+* [Jim Ciallella](https://github.com/allella)
 * [Mihir Somani](https://github.com/MihirSomani) - Docker / K8s
 * [Vaibhav Singh](https://github.com/vaibhavsingh97)
 * [Tim Chen](https://github.com/timmyichen)
