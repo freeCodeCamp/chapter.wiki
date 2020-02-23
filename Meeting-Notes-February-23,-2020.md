@@ -11,7 +11,7 @@ Before you dive into the notes, please make sure you have read the following:
 ## Agenda
 Review development progress from the previous two weeks.
 ## Development Progress
-* Fran started us out with a joke that landed hard due to internet lag, paraphrasing "I don't think we're on the same page, but I hope we can at least get on the same Chapter today" - Fran Zeko
+* Fran started us out with a joke that landed hard due to internet lag, paraphrasing "I don't think we're on the same page, but I hope we can at least get on the same Chapter today" - Fran Zekan
 * Fran has started React UIs [#341 to CRUD events](https://github.com/freeCodeCamp/chapter/pull/341) and [#342 to CRUD locations](https://github.com/freeCodeCamp/chapter/pull/342), while others are continuing work on the APIs and other backend issues 
 * For the search bar, it was agreed in [earlier issue #32 to use PostgreSQL queries instead of ElasticSearch](https://github.com/freeCodeCamp/chapter/issues/32). This has the advantage for now of keeping Docker instance size smaller for the MVP because we can use the existing PostgreSQL container instead of lumping in additional ElasticSearch container.
 * Quincy added an [issue #349](https://github.com/freeCodeCamp/chapter/issues/349) for Fran to implement the search functionality for Chapters. We do not intend to search events or other content at this time.
