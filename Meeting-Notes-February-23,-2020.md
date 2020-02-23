@@ -25,12 +25,12 @@ Review development progress from the previous two weeks.
 * SMTP doesn't have an impact on deliverability since it’s only used to send email to the relaying server. However, we will want to strongly encourage the instance owners to setup SPF, DKIM records using the instructions from their preferred transactional email service’s documentation.
 * SMTP doesn't mean we expect organizations to host their own email sending servers. However, large organizations may have their own internal SMTP, which will work just the same as using a 3rd party service.
 * The intention is to steer organizations to select a 3rd party relaying transactional mail service and communicate with these services over an SMTP connection.
-    * [AWS SES](https://aws.amazon.com/ses/pricing/) - 72,000 emails per month
-    * [Mailgun](https://www.mailgun.com/pricing/)
-    * [Mailjet](https://www.mailjet.com/pricing/)
-    * [Mandrill](https://mandrill.com/pricing/)
-    * [Postmark](https://postmarkapp.com/pricing)
-    * [Sendgrid](https://sendgrid.com/free/) - 30-day trial only, then up to 100 emails / day for free
+    * [AWS SES](https://aws.amazon.com/ses/pricing/) - no charge for the first 62,000 emails per month
+    * [Mailgun](https://www.mailgun.com/pricing/) - 3 months free of 3,000, then .80 per 1000 emails
+    * [Mailjet](https://www.mailjet.com/pricing/) - 200 / day, 6000 / month free, then $8.69 per 30000 emails per month
+    * [Mandrill](https://mandrill.com/pricing/)- no free tier, $20 / block of 25000 emails (equivalent to .80 per 1000)
+    * [Postmark](https://postmarkapp.com/pricing) - 100 free emails / month, then $10 for 10000 and $1.25 per 1000 emails
+    * [Sendgrid](https://sendgrid.com/free/) - 30-day trial only, then up to 100 emails / day for free. Then, $14.95 for 100,000 emails per month
 * Fran suggested using Heroku 1-click install for the MVP. This will allow configuration of the .env (environment variables) through Heroku’s interface, such as the SMTP variables. Fran posted [a screenshot of the Heroku ENV interface](https://discordapp.com/channels/633401573002969128/633826607617933353) in Discord
 ## Documentation
 [Jim stubbed out Administrator FAQs](https://github.com/freeCodeCamp/chapter/wiki/Administrator-FAQs)
