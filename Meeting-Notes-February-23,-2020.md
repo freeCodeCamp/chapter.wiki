@@ -39,5 +39,5 @@ Review development progress from the previous two weeks.
 The group agreed to continue with the FAQ and collapse / expand pattern on the Wiki.
 ## Next Meeting
 * Ping Quincy on Discord for meeting invites.
-* The developer group, including Quincy, Fran, and Josh Gent, will meet on Thursday to talk about prototyping the HTML. The design group is optionally invited. Another follow-up the next Thursday with this group
+* The developer group, including Quincy, Fran, and Josh Ghent, will meet on Thursday to talk about prototyping the HTML. The design group is optionally invited. Another follow-up the next Thursday with this group
 * The next Chapter meeting will be on , 2020. Quincy will send invites closer to the meeting.
