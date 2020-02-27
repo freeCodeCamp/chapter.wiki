@@ -33,15 +33,31 @@ TBD</details>
 
 # Setup
 
-What technical skills or knowledge is needed to install Chapter?
+<details>
+<summary>What technical skills or knowledge is needed to install Chapter?</summary><br />
+TBD</details>
 
-Is there technical support?
+<details>
+<summary>Is there technical support?</summary><br />
+TBD</details>
 
 # Post-setup
-How is the Chapter application kept up to date?
+<details>
+<summary>How is the Chapter application kept up to date?</summary><br />
+TBD</details>
 
-How are local chapters and organizers setup?
+<details>
+<summary>How are local chapters and organizers setup?</summary><br />
+TBD</details>
 
-Can our existing users from Meetup.com, Facebook, etc be imported into Chapter?
+<details>
+<summary>Can our existing users from Meetup.com, Facebook, etc be imported into Chapter?</summary><br />
+TBD</details>
 
-How do we deal with fake accounts or blocking abusive users?
+<details>
+<summary>How do we deal with fake accounts or blocking abusive users?</summary><br />
+TBD</details>
+
+<details>
+<summary>Why are our emails going to into recipients' spam folders?</summary><br />
+TBD</details>
