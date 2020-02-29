@@ -1,6 +1,7 @@
 ### Documentation Topics
 
 * [_Chapter's_ Vision](https://github.com/freeCodeCamp/chapter/wiki/Vision)
+* [_Owner_ FAQs](https://github.com/freeCodeCamp/chapter/wiki/Owner-FAQs)
 * [_Administrator_ FAQs](https://github.com/freeCodeCamp/chapter/wiki/Administrator-FAQs)
 
 ### Meeting Notes
