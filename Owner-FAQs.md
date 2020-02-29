@@ -36,7 +36,7 @@ TBD</details>
 ## Setup
 
 <details>
-<summary>How to Create a Google API Key for Auth</summary><br />
+<summary>How does our organization setup a key for Google Sign-in For Websites authentication?</summary><br />
 We need to create documentation - with screenshots - for how to create a Google API Key for authentication. We will store this in our .env file.
 
 When organizers do their initial install of Chapter, they will configure this as part of the onboarding.
