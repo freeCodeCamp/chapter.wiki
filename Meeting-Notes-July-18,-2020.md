@@ -52,4 +52,4 @@ Meetup.com has been sold again in March by WeWork and there's a window of opport
 * Vaibhav will continue with Heroku 1-click deployment. The settings / variables will be set in the Heroku admin UI
 
 ## Next Meeting
-Quincy will share an invite for the next Saturday meeting
+Quincy will share an invite for the Saturday, August 1st meeting at the same time.
