@@ -11,7 +11,7 @@ Before you dive into the notes, please make sure you have read the following:
 * [Vaibhav Singh](https://github.com/vaibhavsingh97) - Mumbai India
 * [Jonathan Seubert](https://github.com/megajon) - Portland, OR - UX / Design
 * [Gwen - Faraday Academy](https://github.com/gwenf) - freeCodeCamp Contributor and runs a Code School 
-* [Philippe Jide](https://github.com/PhiPhiPhi) - Guinea - UX / Designer
+* [Philippe Jide](https://github.com/PhiPhiPhi) - Benin - UX Designer/ Full Stack Developer
 * [Igor Silveira](https://github.com/igorasilveira) - Portugal
 * [Nikhil John](https://github.com/nik-john) - San Francisco Bay Area, CA
 * [Fran Zekan](https://github.com/Zeko369) - Croatia 
