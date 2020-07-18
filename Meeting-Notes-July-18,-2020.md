@@ -3,7 +3,7 @@ Before you dive into the notes, please make sure you have read the following:
 * [_Chapter's_ Vision](https://github.com/freeCodeCamp/chapter/wiki/Vision)
 
 ## In Attendance
-* Project Lead: [Quincy Larson](https://github.com/quincylarson) - Austin, TX
+* Project Lead: [Quincy Larson](https://github.com/quincylarson) - Dallas, TX
 * [Ayotomide Oladipo](https://github.com/tomiiide) - Nigeria
 * [Jim Ciallella](https://github.com/allella) - Greenville, SC
 * [Patrick San Juan](https://github.com/pdotsani) - San Francisco Bay Area, CA
