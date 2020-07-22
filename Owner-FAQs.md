@@ -24,14 +24,14 @@ TBD</details>
 
 <details>
 <summary>How much will it cost?</summary><br />
-This depends on how much you are able to leverage existing web hosting services. For many organizations the cost could range from free to $10-25 per month.<br />
+<p>The _Chapter_ application is free, but there will likely be some cost to run / host the application.</p>
+<p>Organizations may be able to leverage existing hosting services for little or no extra cost. Otherwise, organizations can expect fees from $5-25 USD per month.<p />
 
-Keep in mind, any fees would be for running an entire self-hosted _Chapter_ instance. If you have 100 chapters around the world, then they all can be hosted on a single web server at a fixed cost.<br />
+<p>Keep in mind, any fees would be for running an entire self-hosted _Chapter_ instance. If you have 10, 50, or 100 chapters around the world, then they all can be hosted on a single web server at a relatively fixed cost.</p>
 
-Your organization will pay own and control the _Chapter_ instance and any associated accounts and data.<br />
-
-* Web Hosting: For simplicity, [Heroku](https://www.heroku.com/pricing) will be suggested for organizations without an existing, capable hosting platform with a cost of as little as $10 per month. If your organization has existing hardware or cloud infrastructure, then your administrator should be able to provide an accurate estimate. In some cases, Chapter could be hosted in parallel at no extra hosting cost.
-* Email: Organizations with existing SMTP or transaction-based email services can expect little to no extra cost, but this depends on the volume of notifications (reminders, account notices, etc) which originate from your Chapter instance. Otherwise, the cost of a new 3rd party email sending server can range from free (up to 62,000 emails per month) to  per 1000 emails, to 0 or 0 per month for up to 100,000 emails per month.  Costs would increase based on volume of emails sent per month.
+<p>Your organization will pay for, own, and control the _Chapter_ instance and any associated accounts and data.</p>
+* Web Hosting: For simplicity, a "1-click" host will be suggested for organizations without an existing, capable hosting platform with a cost of as little as $10 USD per month. If your organization has existing hardware or cloud infrastructure, then your administrator should be able to provide an accurate estimate. In some cases, Chapter could be hosted in parallel at no extra hosting cost.
+* Email: Organizations with existing SMTP or transaction-based email services can expect little to no extra cost, but this depends on the volume of notifications (reminders, account notices, etc) which originate from your Chapter instance. Otherwise, the cost of a new 3rd party email sending server can range from free (up to 62,000 emails per month) to  per 1000 emails, to $15 USD per month for up to 100,000 emails per month.  Costs would increase based on volume of emails sent per month.
 
 </details>
 
