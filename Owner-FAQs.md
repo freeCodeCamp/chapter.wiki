@@ -14,8 +14,26 @@ See the [Vision Statement](https://github.com/freeCodeCamp/chapter/wiki/Vision) 
 TBD</details>
 
 <details>
+<summary>Are there any dependencies or 3rd party services involved?</summary><br />
+
+* Authentication: Auth0 will be used an will only support Google logins / authentication for the early releases of _Chapter_.
+* Email: Organizations may relay through an existing SMTP server / service. Otherwise, it will be necessary to setup and configure a transactional email sending service (ex. Amazon SES, Mailgun, Mailjet, Sendgrid, Postmark, Mandrill, etc)
+* User-generated files/uploads: may require a 3rd-party S3-compatible storage service. Instances which are self-hosting with a locally mounted read-write filesystem can opt to configure their instance for local file storage.
+
+</details>
+
+<details>
 <summary>How much will it cost?</summary><br />
-TBD</details>
+This depends on how much you are able to leverage existing web hosting services. For many organizations the cost could range from free to $10-25 per month.<br />
+
+Keep in mind, any fees would be for running an entire self-hosted _Chapter_ instance. If you have 100 chapters around the world, then they all can be hosted on a single web server at a fixed cost.<br />
+
+Your organization will pay own and control the _Chapter_ instance and any associated accounts and data.<br />
+
+* Web Hosting: For simplicity, [Heroku](https://www.heroku.com/pricing) will be suggested for organizations without an existing, capable hosting platform with a cost of as little as $10 per month. If your organization has existing hardware or cloud infrastructure, then your administrator should be able to provide an accurate estimate. In some cases, Chapter could be hosted in parallel at no extra hosting cost.
+* Email: Organizations with existing SMTP or transaction-based email services can expect little to no extra cost, but this depends on the volume of notifications (reminders, account notices, etc) which originate from your Chapter instance. Otherwise, the cost of a new 3rd party email sending server can range from free (up to 62,000 emails per month) to  per 1000 emails, to 0 or 0 per month for up to 100,000 emails per month.  Costs would increase based on volume of emails sent per month.
+
+</details>
 
 <details>
 <summary>What are the minimum hardware requirements to run Chapter?</summary><br />
@@ -36,15 +54,15 @@ TBD</details>
 ## Setup
 
 <details>
+<summary>What technical skills or knowledge is needed to install Chapter?</summary><br />
+The initial setup and configuration of an instance of Chapter will require the experience of a system administrator, IT administrator, DevOps, and/or someone with a solid knowledge of web hosting and working with 3rd party software-as-a-service applications.</details>
+
+<details>
 <summary>How does our organization setup a key for Google Sign-in For Websites authentication?</summary><br />
 We need to create documentation - with screenshots - for how to create a Google API Key for authentication. We will store this in our .env file.
 
 When organizers do their initial install of Chapter, they will configure this as part of the onboarding.
 </details>
-
-<details>
-<summary>What technical skills or knowledge is needed to install Chapter?</summary><br />
-TBD</details>
 
 <details>
 <summary>Is there technical support?</summary><br />
