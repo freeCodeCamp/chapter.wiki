@@ -84,11 +84,11 @@ Patrick was able to get authentication setup with Auth0 and Google.
 He asked if we could use Passport.js instead of Auth0. Quincy and Fran agreed.
 
 ## Documentation
-The [Owner FAQs](https://github.com/freeCodeCamp/chapter/wiki/Owner-FAQs) page now has roughed-in notes on system dependencies / variables, such as an email / SMTP server, Google Auth account, file storage) and hosting costs. 
+The [Owner FAQs](https://github.com/freeCodeCamp/chapter/wiki/Owner-FAQs) page now has roughed-in notes on hosting codes. Plus, an online of system dependencies / variables, such as an email / SMTP server, Google Auth account, and local vs S3 compatible file storage. 
 
 ## Next Steps
-* Fran is going to refactor the code to use TypeGraphQL.
-* The rest of us attendees will wait for his refactor and continue on our specific areas.
+* Fran will refactor the code in the coming days to use TypeGraphQL.
+* The rest of us will wait for his refactor and continue work on our specific areas.
 * Newer contributors were encouraged to setup a local environment, ask questions on [Discord](https://discord.com/channels/633401573002969128/633826607617933353), and can find the ["Beginner Friendly" issues tagged on Github](https://github.com/freeCodeCamp/chapter/issues?q=is%3Aissue+is%3Aopen+label%3A%22Beginner+Friendly%22).
 * Oliver, Ayotomide, and Fran will meet on setting up a Heroku staging environment
 * Ayotomide will merge his work into the [Figma mockup project](https://www.figma.com/proto/q7DikyL3N0c4CUWxHNa97i/Chapter-Prototype?node-id=1%3A2&scaling=scale-down)
