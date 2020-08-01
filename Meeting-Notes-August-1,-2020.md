@@ -48,9 +48,13 @@ Ayotomide suggested a staging environment to deploy each merge to Chapter's mast
 
 Fran shared a few notes on the costs and options for deploying to a host like Digital Ocean or Vultr.  Heroku still prefers the ability for an instance owner to edit their environment variable / configuration in the hosting companies interface.
 
+# Staging Environment / Hosting
+
 Ayotomide suggested the staging deploy process and host should closely mirror the "1-click" deploy we're eventually offering for the _instance_ _owner_.
 
 Quincy suggested we pay for Heroku, since that's the most likely simple host for early adopters.
+
+Fran is going to setup a free Heroku. Oliver, Ayotomide, and Fran will work to copy a working Heroku configuration to a paid freeCodeCamp Heroku teams account.
 
 ## Email
 Jonathan is looking into the tech stack at this point and hasn't jumped into the email issues.
@@ -61,12 +65,12 @@ Bodo offered to be part of the email conversations.
 
 ## Public-facing Interfaces
 
-Ayotomide is working on the admin interfaces and is going to move the user flows into the main Figma account.
+Ayotomide is working on the admin interfaces and is going to move recent work and the previous user flows into the main Figma account.
 
 Vivek shared Figma edit rights with Ayotomide.
 
 ## Auth
-Patrick did get Auth0 to work with Google. He asked if we could use Passport instead of Auth0 and Quincy and Fran agreed.
+Patrick was able to get authentication setup with Auth0 and Google. He asked if we could use Passport instead of Auth0 and Quincy and Fran agreed.
 
 ## Next Steps
 * Fran is going to refactor the code to use TypeGraphQL.
