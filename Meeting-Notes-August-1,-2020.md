@@ -67,7 +67,8 @@ Fran is going to setup a free Heroku. Oliver, Ayotomide, and Fran will work toge
 ## Email
 Jonathan is looking into the tech stack at this point and hasn't jumped into the email issues.
 
-There are at least 12 issues on the [MVP issues board](https://github.com/freeCodeCamp/chapter/labels/MVP) with email in the issue title. Jim suggested tagging these email issues with an "Email" tag.
+There are at least 12 issues on the [MVP issues board](https://github.com/freeCodeCamp/chapter/labels/MVP) with email in the issue title. 
+Jim suggested, and later tagging, these issues with an ["Email" tag](https://github.com/freeCodeCamp/chapter/labels/Email).
 
 Bodo offered to be part of the email conversations.
 
