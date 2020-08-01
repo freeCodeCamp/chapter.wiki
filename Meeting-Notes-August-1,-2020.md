@@ -20,7 +20,7 @@ Before you dive into the notes, please make sure you have read the following:
 * [Issue Queue](https://github.com/freeCodeCamp/chapter/issues)
 
 ## Project Direction
-Quincy shared thoughts about online events / conferences / meetups continuing to depend heavily on in-person events after the pandemic. He referenced his personal experience with a decline in online event engagement. Plus, ComicCon, one of the largest in North America has a [significant decline in attendance](https://screenrant.com/comic-con-home-a-massive-failure/), despite the event being free to attend from home.
+Quincy shared thoughts about online events / conferences / meetups continuing to depend heavily on in-person events after the pandemic. He has observed a decline in engagement in many of the online conferences or events he's attended recently . Plus, Comic-Con, one of the largest in North America, had a [significant decline in attendance](https://screenrant.com/comic-con-home-a-massive-failure/) even though the online event was free.
 
 ## Refactoring to TypeGraphQL
 
