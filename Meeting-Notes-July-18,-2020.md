@@ -14,7 +14,7 @@ Before you dive into the notes, please make sure you have read the following:
 * [Philippe Jide](https://github.com/PhiPhiPhi) - Benin - UX Designer/ Full Stack Developer
 * [Igor Silveira](https://github.com/igorasilveira) - Portugal
 * [Nikhil John](https://github.com/nik-john) - San Francisco Bay Area, CA
-* [Fran Zekan](https://github.com/Zeko369) - Croatia 
+* [Fran Zekan](https://github.com/Zeko369) - Zagreb, Croatia 
 
 ## Agenda
 Talk about plans after the pandemic is over.
