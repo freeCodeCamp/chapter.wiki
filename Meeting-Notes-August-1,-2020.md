@@ -11,7 +11,7 @@ Before you dive into the notes, please make sure you have read the following:
 * [Bodo Eichstadt](https://github.com/bodo) - Berlin, Germany
 * [Tim Chen](https://github.com/timmyichen) - San Francisco Bay Area, CA
 * [Oliver Eyton-Williams](https://github.com/ojeytonwilliams) - Brussels, Belgium - Full-time with freeCodeCamp
-* [Fran Zekan](https://github.com/Zeko369) - Croatia 
+* [Fran Zekan](https://github.com/Zeko369) - Zagreb, Croatia 
 * [Vivek Agrawal](https://github.com/vkweb)
 
 ## Current Status
