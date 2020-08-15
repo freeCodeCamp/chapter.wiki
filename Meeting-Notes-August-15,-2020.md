@@ -1,0 +1,47 @@
+Before you dive into the notes, please make sure you have read the following:
+* [_Chapter's_ README](https://github.com/freeCodeCamp/chapter/blob/master/README.md)
+* [_Chapter's_ Vision](https://github.com/freeCodeCamp/chapter/wiki/Vision)
+
+## In Attendance
+* [Quincy Larson](https://github.com/quincylarson) - Dallas, TX
+* [Bodo Eichstadt](https://github.com/bodo) - Berlin, Germany
+* [Ayotomide Oladipo](https://github.com/tomiiide) - Nigeria
+* [Jim Ciallella](https://github.com/allella) - Greenville, SC
+* [Jonathan Seubert](https://github.com/megajon) - Beaverton, Oregon - UX / Design
+* [Fran Zekan](https://github.com/Zeko369) - Zagreb, Croatia 
+* [Oliver Eyton-Williams](https://github.com/ojeytonwilliams) - Brussels, Belgium - Full-time with freeCodeCamp
+* [Chris](https://github.com/mojo706) - Nairobi, Kenya
+
+## Current Status
+* [MVP Project Cards](https://github.com/freeCodeCamp/chapter/projects/1)
+* [MVP Issues](https://github.com/freeCodeCamp/chapter/labels/MVP)
+* [Issue Queue](https://github.com/freeCodeCamp/chapter/issues)
+
+## Project Updates
+
+Express-based REST to [TypeGraphQL](https://github.com/MichalLytek/type-graphql) and GraphQL.  In development mode there are two commands to run either the back-end or front-end without necessarily needing to host Docker, which is harder on Microsoft Windows.
+
+GitPod vs GitHub Codespaces was discussed. Fran suggested GitHub Codespaces, due out to the public in September, since it has better integration.
+
+## Email
+
+Jonathan asked if users need to receive an invite to a Chapter. For the MVP, anybody will be able to join through the website landing page.
+
+Quincy asked if Meetup.com has a workflow for invites to confirm if invite-only is a common feature.
+
+The first email to be sent from Chapter would be a welcome email.  We won't have an invite email sent from Chapter for the MVP.
+
+Email validation will not be necessary since we're using Google Auth.
+
+## Auth
+Patrick St John couldn't make the meeting, but he's making progress on Google Auth.
+
+## Documentation
+The [Owner FAQs](https://github.com/freeCodeCamp/chapter/wiki/Owner-FAQs) page now has roughed-in notes on hosting codes. Plus, an online of system dependencies / variables, such as an email / SMTP server, Google Auth account, and local vs S3 compatible file storage. 
+
+## Next Steps
+* Bodo will work with Jonathan and Tomide to merge [the Google Doc on email](https://docs.google.com/document/d/1VE0zqJPgTOdAOTP2Bcmdjved8uCbAoFxOjuKFs93krk/edit) and [email issues](https://meet.google.com/linkredirect?authuser=0&dest=https%3A%2F%2Fgithub.com%2FfreeCodeCamp%2Fchapter%2Fissues%3Fq%3Dis%253Aopen%2Bis%253Aissue%2Blabel%253AEmail) to update the [existing user workflows](https://www.figma.com/file/ehgBfxoLKrlSZH0uftD6dA/Chapter-Trial?node-id=0%3A1) for MVP and [post-MVP roadmap issues](https://github.com/freeCodeCamp/chapter/issues?q=+label%3ARoadmap+).
+* Fran will update the README.md with technical updates
+
+## Next Meeting
+Quincy will share an invite for the Saturday, August 15th meeting at the same time, 18:00 UTC.
