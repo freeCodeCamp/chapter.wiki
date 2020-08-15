@@ -41,7 +41,7 @@ Email validation will not be necessary since we're using Google Auth.
 Patrick St John couldn't make the meeting, but he's making progress on Google Auth.
 
 ## Documentation
-The [Owner FAQs](https://github.com/freeCodeCamp/chapter/wiki/Owner-FAQs) page now has roughed-in notes on hosting codes. Plus, an online of system dependencies / variables, such as an email / SMTP server, Google Auth account, and local vs S3 compatible file storage. 
+All of the technical documentation now exists in [CONTRIBUTING.md](https://github.com/freeCodeCamp/chapter/blob/master/CONTRIBUTING.md) or [README.md](https://github.com/freeCodeCamp/chapter/blob/master/README.md), per [#380](https://github.com/freeCodeCamp/chapter/issues/360)
 
 ## Next Steps
 * Bodo will work with Jonathan and Tomide to merge [the Google Doc on email](https://docs.google.com/document/d/1VE0zqJPgTOdAOTP2Bcmdjved8uCbAoFxOjuKFs93krk/edit) and [email issues](https://meet.google.com/linkredirect?authuser=0&dest=https%3A%2F%2Fgithub.com%2FfreeCodeCamp%2Fchapter%2Fissues%3Fq%3Dis%253Aopen%2Bis%253Aissue%2Blabel%253AEmail) to update the [existing user workflows](https://www.figma.com/file/ehgBfxoLKrlSZH0uftD6dA/Chapter-Trial?node-id=0%3A1) for MVP and [post-MVP roadmap issues](https://github.com/freeCodeCamp/chapter/issues?q=+label%3ARoadmap+).
