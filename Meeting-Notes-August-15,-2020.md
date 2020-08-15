@@ -49,4 +49,4 @@ The [Owner FAQs](https://github.com/freeCodeCamp/chapter/wiki/Owner-FAQs) page n
 * Quincy asked Bodo to think through how organizers can start to collect their members email addresses prepare to move their users to Chapter.
 
 ## Next Meeting
-Quincy will share an invite for the Saturday, August 15th meeting at the same time, 18:00 UTC.
+Quincy will share an invite for the Saturday, August 29th meeting at the same time, 18:00 UTC.
