@@ -19,7 +19,9 @@ Before you dive into the notes, please make sure you have read the following:
 
 ## Project Updates
 
-Express-based REST to [TypeGraphQL](https://github.com/MichalLytek/type-graphql) and GraphQL.  In development mode there are two commands to run either the back-end or front-end without necessarily needing to host Docker, which is harder on Microsoft Windows.
+Fran converted the previous Express-based REST backend to [TypeGraphQL](https://github.com/MichalLytek/type-graphql), GraphQL, and Apollo.
+
+In development mode there are now two commands to run either the back-end or front-end without necessarily needing to host Docker. Docker  is harder to run on Microsoft Windows, so this will make things simple for front-end contributors.
 
 GitPod vs GitHub Codespaces was discussed. Fran suggested GitHub Codespaces, due out to the public in September, since it has better integration.
 
@@ -42,6 +44,7 @@ The [Owner FAQs](https://github.com/freeCodeCamp/chapter/wiki/Owner-FAQs) page n
 ## Next Steps
 * Bodo will work with Jonathan and Tomide to merge [the Google Doc on email](https://docs.google.com/document/d/1VE0zqJPgTOdAOTP2Bcmdjved8uCbAoFxOjuKFs93krk/edit) and [email issues](https://meet.google.com/linkredirect?authuser=0&dest=https%3A%2F%2Fgithub.com%2FfreeCodeCamp%2Fchapter%2Fissues%3Fq%3Dis%253Aopen%2Bis%253Aissue%2Blabel%253AEmail) to update the [existing user workflows](https://www.figma.com/file/ehgBfxoLKrlSZH0uftD6dA/Chapter-Trial?node-id=0%3A1) for MVP and [post-MVP roadmap issues](https://github.com/freeCodeCamp/chapter/issues?q=+label%3ARoadmap+).
 * Fran will update the README.md with technical updates
+* Quincy asked Bodo to think through how organizers can start to collect their members email addresses to prepare for a move to Chapter. 
 
 ## Next Meeting
 Quincy will share an invite for the Saturday, August 15th meeting at the same time, 18:00 UTC.
