@@ -10,14 +10,19 @@ See the [Vision Statement](https://github.com/freeCodeCamp/chapter/wiki/Vision) 
 </details>
 
 <details>
-<summary>What is the terminology used by Chapter, e.g. instance, chapter?</summary><br />
-TBD</details>
+<summary>What is the terminology used by Chapter, e.g. instance, chapter, organization?</summary><br />
+
+The vocabulary used for the project is described in the (Terminology section of the project's overview page).[https://github.com/freeCodeCamp/chapter#terminology]. 
+</details>
 
 <details>
 <summary>Are there any dependencies or 3rd party services involved?</summary><br />
 
 * Authentication: Auth0 will be used an will only support Google logins / authentication for the early releases of _Chapter_.
-* Email: Organizations may relay through an existing SMTP server / service. Otherwise, it will be necessary to setup and configure a transactional email sending service (ex. Amazon SES, Mailgun, Mailjet, Sendgrid, Postmark, Mandrill, etc)
+* Email: Organizations may relay transaction emails originating from the instance through a remote SMTP server, including:
+  - your organization's existing SMTP relaying services
+  - 3rd party service (ex. Amazon SES, Mailgun, Mailjet, Sendgrid, Postmark, Mandrill, etc).
+  - Though, it may be possible, _localhost_ email relaying is not suggested or supported. 
 * User-generated files/uploads: may require a 3rd-party S3-compatible storage service. Instances which are self-hosting with a locally mounted read-write filesystem can opt to configure their instance for local file storage.
 
 </details>
@@ -66,7 +71,7 @@ When organizers do their initial install of Chapter, they will configure this as
 
 <details>
 <summary>Is there technical support?</summary><br />
-TBD</details>
+A best-effort at support will be provided by our development community volunteers at (the Chapter project's "Issues" queue)[https://github.com/freeCodeCamp/chapter/issues].</details>
 
 ## Post-setup
 <details>
