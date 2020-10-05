@@ -18,7 +18,7 @@ The vocabulary used for the project is described in the (Terminology section of 
 <details>
 <summary>Are there any dependencies or 3rd party services involved?</summary><br />
 
-* Authentication: Auth0 will be used an will only support Google logins / authentication for the early releases of _Chapter_.
+* Authentication: Passport will be used an will only support Google logins / authentication for the early releases of _Chapter_.
 * Email: Organizations may relay transaction emails originating from the instance through a remote SMTP server, including:
   - your organization's existing SMTP relaying services
   - 3rd party service (ex. Amazon SES, Mailgun, Mailjet, Sendgrid, Postmark, Mandrill, etc).
