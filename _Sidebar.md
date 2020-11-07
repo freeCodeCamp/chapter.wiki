@@ -5,6 +5,8 @@
 * [_Administrator_ FAQs](https://github.com/freeCodeCamp/chapter/wiki/Administrator-FAQs)
 
 ### Meeting Notes
+
+* [November 7, 2020](https://github.com/freeCodeCamp/chapter/wiki/Meeting-Notes-November-7,-2020)
 * [September 12, 2020](https://github.com/freeCodeCamp/chapter/wiki/Meeting-Notes-September-12,-2020)
 * [August 15, 2020](https://github.com/freeCodeCamp/chapter/wiki/Meeting-Notes-August-15,-2020)
 * [August 1, 2020](https://github.com/freeCodeCamp/chapter/wiki/Meeting-Notes-August-1,-2020)
