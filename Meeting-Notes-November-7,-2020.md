@@ -24,7 +24,7 @@ Before you dive into the notes, please make sure you have read the following:
 * Quincy reiterated there are freeCodeCamp chapters in countries, like China, which have a handle on the pandemic. Those chapters are already having in-person events and can help be beta-testers for the MVP.
 * A [few pull-requests from @katien](https://github.com/freeCodeCamp/chapter/pulls?q=author%3Akatien) have been merged in to add URL-related fields to better accommodate virtual events and/or video streams.
 * Fran said the API and core admin functionality for CRUD (create, read, update, delete) of events is mostly finished. The user-facing interfaces have not been developed. **Fran suggested this as the next action item for someone to tackle.**
-* Jim shared [thoughts on event authorization](https://github.com/freeCodeCamp/chapter/issues/270#issuecomment-723489584) and **@katien will look at it as a next step via #270**.
+* Jim shared [thoughts on event role authorization](https://github.com/freeCodeCamp/chapter/issues/270#issuecomment-723489584) and notes are stored on #270 for future conversations once authentication is in place.
 * [Ryuno-ki has worked on a few front-end items](https://github.com/freeCodeCamp/chapter/pulls?q=author%3ARyuno-ki) and needs to learn more about Apollo and GraphQL to proceed.
 
 ## Development Environment
