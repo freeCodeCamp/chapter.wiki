@@ -32,7 +32,7 @@ Before you dive into the notes, please make sure you have read the following:
 * Fran suggested having a full-docker, semi-docker for just databases, and standalone. Fran said there is a IS_DOCKER flag in the .env and that may need some database commands to work correctly with or without _docker-compose exec_.
 * Oliver suggested trying Github Actions to help auto-build the development environment.  This would be similar to what freeCodeCamp is doing.
 * Fran mentioned [Github Codespaces](https://github.com/features/codespaces) as a potential tool to spin up a Linux Virtual Machine (VM) with [VS Code](https://code.visualstudio.com/) as a one-click tool. However, it may cost money to the contributor.
-* Quincy said [Gitpod is another similar tool](https://www.gitpod.io) that's been used by freeCodeCamp. [Gitpod has a free 50 hour tier](https://www.gitpod.io/pricing/). He's prefer to work with a familiar tool. **Oliver will look into this action item.**
+* Quincy said [Gitpod is another similar tool](https://www.gitpod.io) that's been used by freeCodeCamp. [Gitpod has a free 50 hour tier](https://www.gitpod.io/pricing/). He's prefer to work with a familiar tool. **Oliver will look into this issue and we have a conversation started on [issue #384](https://github.com/freeCodeCamp/chapter/issues/384).**
 
 ## Authentication
 * Ryuno-ki asked about using Google Authentication because it would be blocked in countries like China.
