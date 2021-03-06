@@ -17,25 +17,30 @@ Before you dive into the notes, please make sure you have read the following:
 * [Issue Queue](https://github.com/freeCodeCamp/chapter/issues)
 
 ## freeCodeCamp Updates
-* Quincy and fCC's focus has been largely on fCC projects and we need to get Chapter moving again to prepare for when meetups return around the world.
-* The [Data Science curriculum](https://www.freecodecamp.org/news/building-a-data-science-curriculum-with-advanced-math-and-machine-learning/) is outlined. Donations that will be matched by a large donor.
+* Quincy and fCC's focus has been largely on fCC projects.
+* We need to get Chapter moving again to prepare for the return to in-person meetup events around the globe.
+* The [Data Science curriculum](https://www.freecodecamp.org/news/building-a-data-science-curriculum-with-advanced-math-and-machine-learning/) is outlined. Donations that will be matched by donor [Darrell Silver](https://twitter.com/darrellsilver).
 * The [Localization of freeCodeCamp into Spanish and Chinese](https://www.freecodecamp.org/news/world-language-translation-effort/) is now live. And soon dozens of additional languages will follow.
 * fCC launched it's own [self-hosted community chat server](https://www.freecodecamp.org/news/introducing-freecodecamp-chat/).
-* Olivier has been working to restore [Dev Docs](https://devdocs.io) for fCC.
+* Olivier couldn't make it, but he's been working to restore the fCC [Dev Docs](https://devdocs.io) and will remain available for Chapter work.
 
 ## Project Updates
-* Fran said the admin side is pretty far along and the email / mailing service is coming together.
-* The front-end, client side only has a few basic pages and it needs the most attention.
-* Fran suggested we may have something usable in 3-4 months if we return to the previous pace and plan to meet every couple weeks again.
-* Quincy suggested we work toward a video demo to show the momentum based on the "golden path" of user stories.
-* Patrick will have more bandwidth to take on more than the [authentication](https://github.com/freeCodeCamp/chapter/issues/437), which will use a Passport.js flavor to send emails to allow logins.
-* [Jonathan](https://github.com/freeCodeCamp/chapter/pulls?q=author%3Amegajon) has an [open #428 pull request for fixing an email resolver issue](https://github.com/freeCodeCamp/chapter/pull/428) and doing input validation. This needs review. 
-* Jonathan offered to do a lo-fi wireframe alternative to Figma of the "golden path". Quincy suggested roughing things out in HTML instead of building an new visual representation.
-* Jonathan and Tom has been having an issue rendering the front end which may be related to Node 13 vs Node 14. Fran shared a possible fix in Discord
-* Fran said there are no CRUD forms on the front-end
-* Tom suggested moving to Node 14
-* Tom had a working example on Heroku's free-tier, but it was crashing a lot. https://chapter-server.herokuapp.com/graphql
-* Fran said we can host a back-end on something like Digital Ocean or Vultr and have it public so developers can use that instead of necessarily needing to run their own full back-end.
+* Fran said the admin CRUD functionality is relatively far along.
+* The front-end, client side only has a few basic pages, no forms, and these pages need the most immediate attention to move along the [MVP user stories](https://github.com/freeCodeCamp/chapter/issues?q=is%3Aopen+is%3Aissue+label%3AMVP++label%3AUI%2FUX).
+* Fran suggested we are looking at at least the 3-4 months for a usable MVP and more likely 6 months to get it in the hands of others. This assumes we return to the previous pace, including as-needed meetings to keep up the momentum, and don't have scope creep with new features..
+* Fran is busy for the 2-3 weeks, but plans to be available in 3 weeks.
+* Quincy suggested we work on outlining a "golden path" of a video demo to highlight the features / user stories of the MVP as a way to get other developers and eventual _owners_ excited about the direction by demonstrate the progress.
+* Patrick has more time available to take on the [authentication](https://github.com/freeCodeCamp/chapter/issues/437) and other tasks.
+* The authentication package will use a Passport.js flavor to send emails to allow logins and Patrick expects much of the code written for the previous Google Authentication direction can be reused.
+* [Jonathan](https://github.com/freeCodeCamp/chapter/pulls?q=author%3Amegajon) has an [open #428 pull request for fixing an email resolver issue](https://github.com/freeCodeCamp/chapter/pull/428) and doing input validation. This needs review. Jim added Fran as a reviewer. 
+* Jonathan offered to create a lo-fi wireframe to supplement the [existing visuals](https://github.com/freeCodeCamp/chapter#ui--ux--design-references). Quincy suggested roughing things out in HTML instead of building an new visual representation.  Quincy didn't think sharing a newer Figma-style document with devs or users would be as effective in promoting the progress through a video and / or a roughly working demo application.
+* Jonathan and Tom has been having an issue rendering the front end which seems related to Node 13 vs Node 14. Fran shared a likely fix in Discord, which involved removing`   "engines": {`
+    `"node": ">=14.15.0",`
+    `"npm": ">=6.14.8"`
+  `}` from the package.json
+* Tom suggested moving to Node 14.
+* Tom had a working example on Heroku's free-tier, but it was crashing a lot. He restarted it and [shared the GraphQL page](https://chapter-server.herokuapp.com/graphql) as an example.
+* Fran said we can host a development back-end on a cheap host, like Digital Ocean or Vultr, and have it public so developers can use a back-end URL instead of needing to run their own full back-end.
 * Fran suggested a shared MailTrap account for the shared development back-end server.  We'll need to look into the terms of service and security implications of sharing an account.
 * We are still planning to suggest Heroku as the default _instance_ hosting for MVP. _Owners_ will have the ability to host the MVP application on own server and tweak .env files manually, but the initial documentation will focus on Heroku deployment.
 * Tom was interested in doing some smaller meetings to get familiar with other areas of the site.
@@ -43,6 +48,7 @@ Before you dive into the notes, please make sure you have read the following:
 
 ## Chat
 [freeCodeCamp now has a self-hosted community chat server](https://www.freecodecamp.org/news/introducing-freecodecamp-chat/).  Quincy asked for a vote on moving away from Discord and everyone who voted was in favor of moving.
+* Quincy will create the new channel later today (March 6th) and he'll pin a message to Discord directing everyone to the new chat tool.
 
 ## Next Meeting
-Quincy will share an invite on the [Discord #general channel](https://discord.com/channels/633401573002969128/633401573002969132) for the next meeting at the same time once we establish another meeting is warranted.
+Quincy will share an invite on the [Chapter chat channel](https://chat.freecodecamp.org/) for the next meeting at the same time once we establish another meeting is warranted.
