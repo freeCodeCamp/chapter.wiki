@@ -30,9 +30,12 @@ Before you dive into the notes, please make sure you have read the following:
 * Fran suggested we are looking at at least the 3-4 months for a usable MVP and more likely 6 months to get it in the hands of others. This assumes we return to the previous pace, including as-needed meetings to keep up the momentum, and don't have scope creep with new features..
 * Fran is busy for the 2-3 weeks, but plans to be available in 3 weeks.
 * Quincy suggested we work on outlining a "golden path" of a video demo to highlight the features / user stories of the MVP as a way to get other developers and eventual _owners_ excited about the direction by demonstrate the progress.
+* Fran talked about breaking the user stories into smaller tasks.
+* Jim suggested we stick with the [user stories and Github MVP Project for the broader MVP goals](https://github.com/freeCodeCamp/chapter/projects/1), but add a task list to the top of the user stories with a more fine-grained checklist with links to the specific conversations and less comprehensive tasks. [#360](https://github.com/freeCodeCamp/chapter/issues/360) is an example of this pattern. 
 * Patrick has more time available to take on the [authentication](https://github.com/freeCodeCamp/chapter/issues/437) and other tasks.
 * The authentication package will use a Passport.js flavor to send emails to allow logins and Patrick expects much of the code written for the previous Google Authentication direction can be reused.
-* [Jonathan](https://github.com/freeCodeCamp/chapter/pulls?q=author%3Amegajon) has an [open #428 pull request for fixing an email resolver issue](https://github.com/freeCodeCamp/chapter/pull/428) and doing input validation. This needs review. Jim added Fran as a reviewer. 
+* [Jonathan](https://github.com/freeCodeCamp/chapter/pulls?q=author%3Amegajon) has an [open #428 pull request for fixing an email resolver issue](https://github.com/freeCodeCamp/chapter/pull/428) and doing input validation. This needs review. Jim added Fran as a reviewer.
+* Jonathan likes using Node Mailer App, which provides a local mail server with SMTP, as an alternative to "fake / dummy" 3rd party SMTP testing services, like [Ethereal](https://ethereal.email/) or [Mailtrap](https://mailtrap.io).
 * Jonathan offered to create a lo-fi wireframe to supplement the [existing visuals](https://github.com/freeCodeCamp/chapter#ui--ux--design-references). Quincy suggested roughing things out in HTML instead of building an new visual representation.  Quincy didn't think sharing a newer Figma-style document with devs or users would be as effective in promoting the progress through a video and / or a roughly working demo application.
 * Jonathan and Tom has been having an issue rendering the front end which seems related to Node 13 vs Node 14. Fran shared a likely fix in Discord, which involved removing`   "engines": {`
     `"node": ">=14.15.0",`
@@ -45,6 +48,7 @@ Before you dive into the notes, please make sure you have read the following:
 * We are still planning to suggest Heroku as the default _instance_ hosting for MVP. _Owners_ will have the ability to host the MVP application on own server and tweak .env files manually, but the initial documentation will focus on Heroku deployment.
 * Tom was interested in doing as needed smaller meetings to get familiar with other areas of the application, like the Auth side.
 * Matthew would like to put his experience toward the front-end. He'll work with Jim and Jonathan.
+* Jim asked Tom for help with updating the Docker docs since some developers use Docker only for Postgres, others aren't using it and are running local services, while others are using Docker on different operating systems. Tom won't be available until the following weekend. 
 
 ## Chat
 * [freeCodeCamp now has a self-hosted community chat server](https://www.freecodecamp.org/news/introducing-freecodecamp-chat/).
