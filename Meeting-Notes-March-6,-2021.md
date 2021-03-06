@@ -6,7 +6,7 @@ Before you dive into the notes, please make sure you have read the following:
 * [Quincy Larson](https://github.com/quincylarson) - Dallas, TX USA
 * [Jim Ciallella](https://github.com/allella) - Greenville, SC USA
 * [Fran Zekan](https://github.com/Zeko369) - Zagreb, Croatia. University student and board game designer
-* [Patrick San Juan](https://github.com/pdotsani), Software Engineer at Moody's Analytics, SF Bay Area USA.
+* [Patrick San Juan](https://github.com/pdotsani) - Software Engineer at Moody's Analytics, SF Bay Area USA.
 * [Tom Noland](https://github.com/tomnoland) - Boulder, Colorado USA
 * [Jonathan Seubert](https://github.com/megajon) - Beaverton, Oregon USA - UX / Design
 * [Matthew MacPherson](https://github.com/paizle) - Full-stack (Java). Loves the front end/visual
@@ -41,14 +41,17 @@ Before you dive into the notes, please make sure you have read the following:
 * Tom suggested moving to Node 14.
 * Tom had a working example on Heroku's free-tier, but it was crashing a lot. He restarted it and [shared the GraphQL page](https://chapter-server.herokuapp.com/graphql) as an example.
 * Fran said we can host a development back-end on a cheap host, like Digital Ocean or Vultr, and have it public so developers can use a back-end URL instead of needing to run their own full back-end.
-* Fran suggested a shared MailTrap account for the shared development back-end server.  We'll need to look into the terms of service and security implications of sharing an account.
+* Fran suggested a MailTrap account for the shared development back-end server.  We'll need to look into the terms of service and security implications of sharing an account.
 * We are still planning to suggest Heroku as the default _instance_ hosting for MVP. _Owners_ will have the ability to host the MVP application on own server and tweak .env files manually, but the initial documentation will focus on Heroku deployment.
-* Tom was interested in doing some smaller meetings to get familiar with other areas of the site.
-* Matthew would like to put his experience toward working on the front-end. He'll work with Jim and Jonathan.
+* Tom was interested in doing as needed smaller meetings to get familiar with other areas of the application, like the Auth side.
+* Matthew would like to put his experience toward the front-end. He'll work with Jim and Jonathan.
 
 ## Chat
-[freeCodeCamp now has a self-hosted community chat server](https://www.freecodecamp.org/news/introducing-freecodecamp-chat/).  Quincy asked for a vote on moving away from Discord and everyone who voted was in favor of moving.
-* Quincy will create the new channel later today (March 6th) and he'll pin a message to Discord directing everyone to the new chat tool.
+* [freeCodeCamp now has a self-hosted community chat server](https://www.freecodecamp.org/news/introducing-freecodecamp-chat/).
+* Quincy asked for a vote on moving away from Discord and everyone who voted was in favor.
+* Quincy will create the new channel on [chat.freecodecamp.org](https://chat.freecodecamp.org) later today (March 6th).
+* Quincy will pin a message to Discord directing everyone to the new chat tool.
+* The old Discord will not be deleted.
 
 ## Next Meeting
-Quincy will share an invite on the [Chapter chat channel](https://chat.freecodecamp.org/) for the next meeting at the same time once we establish another meeting is warranted.
+Quincy will share an invite on the [Chapter chat channel](https://chat.freecodecamp.org/channel/chapter) for the next meeting at the same time once we establish another meeting is warranted.
