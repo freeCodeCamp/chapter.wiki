@@ -21,23 +21,23 @@ Before you dive into the notes, please make sure you have read the following:
 * We need to get Chapter moving again to prepare for the return to in-person meetup events around the globe.
 * The [Data Science curriculum](https://www.freecodecamp.org/news/building-a-data-science-curriculum-with-advanced-math-and-machine-learning/) is outlined. Donations that will be matched by donor [Darrell Silver](https://twitter.com/darrellsilver).
 * The [Localization of freeCodeCamp into Spanish and Chinese](https://www.freecodecamp.org/news/world-language-translation-effort/) is now live. And soon dozens of additional languages will follow.
-* fCC launched it's own [self-hosted community chat server](https://www.freecodecamp.org/news/introducing-freecodecamp-chat/).
+* fCC launched its own [self-hosted community chat server](https://www.freecodecamp.org/news/introducing-freecodecamp-chat/).
 * Olivier couldn't make it, but he's been working to restore the fCC [Dev Docs](https://devdocs.io) and will remain available for Chapter work.
 
 ## Project Updates
 * Fran said the admin CRUD functionality is relatively far along.
 * The front-end, client side only has a few basic pages, no forms, and these pages need the most immediate attention to move along the [MVP user stories](https://github.com/freeCodeCamp/chapter/issues?q=is%3Aopen+is%3Aissue+label%3AMVP++label%3AUI%2FUX).
-* Fran suggested we are looking at at least the 3-4 months for a usable MVP and more likely 6 months to get it in the hands of others. This assumes we return to the previous pace, including as-needed meetings to keep up the momentum, and don't have scope creep with new features..
-* Fran is busy for the 2-3 weeks, but plans to be available in 3 weeks.
-* Quincy suggested we work on outlining a "golden path" of a video demo to highlight the features / user stories of the MVP as a way to get other developers and eventual _owners_ excited about the direction by demonstrate the progress.
+* Fran suggested we are looking at at least the 3-4 months for a usable MVP and more likely 6 months to get it in the hands of others. This assumes a return to the previous pace, as-needed meetings to keep up the momentum, and avoiding scope creep with new features.
+* Fran is busy for the next 2-3 weeks, but plans to be available in 3 weeks.
+* Quincy suggested we work on outlining a "golden path" for a video demo to highlight the features / user stories of the MVP as a way to get other developers and eventual _owners_ excited about the direction and progress.
 * Fran talked about breaking the user stories into smaller tasks.
-* Jim suggested we stick with the [user stories and Github MVP Project for the broader MVP goals](https://github.com/freeCodeCamp/chapter/projects/1), but add a task list to the top of the user stories with a more fine-grained checklist with links to the specific conversations and less comprehensive tasks. [#360](https://github.com/freeCodeCamp/chapter/issues/360) is an example of this pattern. 
+* Jim suggested we stick with the [user stories and Github MVP Project for the broader MVP goals](https://github.com/freeCodeCamp/chapter/projects/1), but add a task list to the top of the user stories with a more fine-grained checklist with links to specific issues and conversations. [#360](https://github.com/freeCodeCamp/chapter/issues/360) is an example of this pattern. 
 * Patrick has more time available to take on the [authentication](https://github.com/freeCodeCamp/chapter/issues/437) and other tasks.
-* The authentication package will use a Passport.js flavor to send emails to allow logins and Patrick expects much of the code written for the previous Google Authentication direction can be reused.
+* The authentication package will use a Passport.js flavor to send login emails.  Patrick expects to reuse much of the code written for the previous / abandoned Google Authentication Auth direction.
 * [Jonathan](https://github.com/freeCodeCamp/chapter/pulls?q=author%3Amegajon) has an [open #428 pull request for fixing an email resolver issue](https://github.com/freeCodeCamp/chapter/pull/428) and doing input validation. This needs review. Jim added Fran as a reviewer.
-* Jonathan likes using Node Mailer App, which provides a local mail server with SMTP, as an alternative to "fake / dummy" 3rd party SMTP testing services, like [Ethereal](https://ethereal.email/) or [Mailtrap](https://mailtrap.io).
+* Jonathan likes using [Node Mailer App](https://nodemailer.com/app/), which provides a local mail server with SMTP, as an alternative to "fake / dummy" 3rd party SMTP testing services, like [Ethereal](https://ethereal.email/) or [Mailtrap](https://mailtrap.io).
 * Jonathan offered to create a lo-fi wireframe to supplement the [existing visuals](https://github.com/freeCodeCamp/chapter#ui--ux--design-references). Quincy suggested roughing things out in HTML instead of building an new visual representation.  Quincy didn't think sharing a newer Figma-style document with devs or users would be as effective in promoting the progress through a video and / or a roughly working demo application.
-* Jonathan and Tom has been having an issue rendering the front end which seems related to Node 13 vs Node 14. Fran shared a likely fix in Discord, which involved removing`   "engines": {`
+* Jonathan and Tom are having an issue rendering the front end, which seems related to Node 13 vs Node 14. Fran shared a likely fix in Discord, which involved removing`   "engines": {`
     `"node": ">=14.15.0",`
     `"npm": ">=6.14.8"`
   `}` from the package.json
@@ -46,8 +46,8 @@ Before you dive into the notes, please make sure you have read the following:
 * Fran said we can host a development back-end on a cheap host, like Digital Ocean or Vultr, and have it public so developers can use a back-end URL instead of needing to run their own full back-end.
 * Fran suggested a MailTrap account for the shared development back-end server.  We'll need to look into the terms of service and security implications of sharing an account.
 * We are still planning to suggest Heroku as the default _instance_ hosting for MVP. _Owners_ will have the ability to host the MVP application on own server and tweak .env files manually, but the initial documentation will focus on Heroku deployment.
-* Tom was interested in doing as needed smaller meetings to get familiar with other areas of the application, like the Auth side.
-* Matthew would like to put his experience toward the front-end. He'll work with Jim and Jonathan.
+* Tom is interested in smaller, as-needed, meetings to get familiar with other areas of the application, like the Auth side.
+* Matthew would like to put his experience toward the front-end development. He'll work with Jim and Jonathan to find a place to get involved.
 * Jim asked Tom for help with updating the Docker docs since some developers use Docker only for Postgres, others aren't using it and are running local services, while others are using Docker on different operating systems. Tom won't be available until the following weekend. 
 
 ## Chat
