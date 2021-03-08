@@ -29,7 +29,7 @@ Before you dive into the notes, please make sure you have read the following:
 * The front-end, client side only has a few basic pages, no forms, and these pages need the most immediate attention to move along the [MVP user stories](https://github.com/freeCodeCamp/chapter/issues?q=is%3Aopen+is%3Aissue+label%3AMVP++label%3AUI%2FUX).
 * Fran suggested we are looking at at least the 3-4 months for a usable MVP and more likely 6 months to get it in the hands of others. This assumes a return to the previous pace, as-needed meetings to keep up the momentum, and avoiding scope creep with new features.
 * Fran is busy for the next 2-3 weeks, but plans to be available in 3 weeks.
-* Quincy suggested we work on outlining a "golden path" for a video demo to highlight the features / user stories of the MVP as a way to get other developers and eventual _owners_ excited about the direction and progress.
+* Quincy suggested we work on [outlining a "golden path" for a video demo to highlight the features / user stories of the MVP](https://github.com/freeCodeCamp/chapter/issues/445) as a way to get other developers and eventual _owners_ excited about the direction and progress.
 * Fran talked about breaking the user stories into smaller tasks.
 * Jim suggested we stick with the [user stories and Github MVP Project for the broader MVP goals](https://github.com/freeCodeCamp/chapter/projects/1), but add a task list to the top of the user stories with a more fine-grained checklist with links to specific issues and conversations. [#360](https://github.com/freeCodeCamp/chapter/issues/360) is an example of this pattern. 
 * Patrick has more time available to take on the [authentication](https://github.com/freeCodeCamp/chapter/issues/437) and other tasks.
@@ -47,7 +47,7 @@ Before you dive into the notes, please make sure you have read the following:
 * Fran suggested a MailTrap account for the shared development back-end server.  We'll need to look into the terms of service and security implications of sharing an account.
 * We are still planning to suggest Heroku as the default _instance_ hosting for MVP. _Owners_ will have the ability to host the MVP application on own server and tweak .env files manually, but the initial documentation will focus on Heroku deployment.
 * Tom is interested in smaller, as-needed, meetings to get familiar with other areas of the application, like the Auth side.
-* Matthew would like to put his experience toward the front-end development. He'll work with Jim and Jonathan to find a place to get involved.
+* Matthew would like to put his experience toward the front-end development. He'll work with Jim and Jonathan to find a place to get involved, such as [#444](https://github.com/freeCodeCamp/chapter/issues/444) and homepage / navigation elements of [#349](https://github.com/freeCodeCamp/chapter/issues/349)
 * Jim asked Tom for help with updating the Docker docs since some developers use Docker only for Postgres, others aren't using it and are running local services, while others are using Docker on different operating systems. Tom won't be available until the following weekend. 
 
 ## Chat
