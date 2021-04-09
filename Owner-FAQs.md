@@ -78,5 +78,5 @@ A best-effort at support will be provided by our development community volunteer
 _Chapter_ will tag minor and major releases which can be deployed by a series of manual steps by your _organization's_ IT staff / _owner_ on a schedule they define.</details>
 
 <details>
-<summary>Why are our **Chapter** _instance's_ emails going to into recipients' spam folders?</summary><br />
-The most common reason for spam is a mis-configured validation records. This typically involves adding DNS records, such as SPF and DKIM. The email service your using to relay email should have documentation on how to properly setup these records to avoid spam folders.</details>
+<summary>Why are our Chapter instance's emails going to into recipients' spam folders?</summary><br />
+The most common reason for spam is missing or incorrect DNS validation records. This typically involves adding SPF and DKIM records. The email service you've configured to work with Chapter will have documentation on how to properly setup these records.</details>
