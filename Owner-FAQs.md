@@ -4,7 +4,7 @@
 
 <details>
 <summary>Who should use Chapter?</summary><br />
-`Chapter` is a self-hosted event registration platform for organizations with local chapters.
+_Chapter_ is a self-hosted event registration platform for organizations with local chapters.
 
 See the [Vision Statement](https://github.com/freeCodeCamp/chapter/wiki/Vision) and [README](https://github.com/freeCodeCamp/chapter/wiki/Vision) for more on the purpose and intended audience.
 </details>
@@ -12,7 +12,7 @@ See the [Vision Statement](https://github.com/freeCodeCamp/chapter/wiki/Vision) 
 <details>
 <summary>What is the terminology used by Chapter, e.g. instance, chapter, organization?</summary><br />
 
-The vocabulary used for the project is described in the (Terminology section of the project's overview page).[https://github.com/freeCodeCamp/chapter#terminology]. 
+The vocabulary used for the project is described in the [Terminology section of the project's overview page].(https://github.com/freeCodeCamp/chapter#terminology). 
 </details>
 
 <details>
@@ -22,7 +22,7 @@ The vocabulary used for the project is described in the (Terminology section of 
   - your organization's existing SMTP relaying services
   - 3rd party service (ex. Amazon SES, Mailgun, Mailjet, Sendgrid, Postmark, Mandrill, etc).
   - Though, it may be possible, _localhost_ email relaying is not suggested or supported. 
-* User-generated files/uploads: may require a 3rd-party S3-compatible storage service. Instances which are self-hosting with a locally mounted read-write filesystem can opt to configure their instance for local file storage.
+* User-generated files/uploads: may require a 3rd-party S3-compatible storage service. Instances which are self-hosting with a locally mounted read-write file system can opt for local file storage.
 
 </details>
 
@@ -45,15 +45,15 @@ TBD</details>
 
 <details>
 <summary>How many local chapters can we support?</summary><br />
-TBD</details>
+There is no limits to the number of _chapters_. However, your _organization_ will need to provide hosting with enough resources to accommodate any higher levels of traffic and resource requirements.</details>
 
 <details>
 <summary>Can Chapter be run on our existing hardware / server?</summary><br />
-TBD</details>
+Yes, if your _organization_ has an existing web server infrastructure running an up-to-date Linux operating system.</details>
 
 <details>
 <summary>Can Chapter be run under our existing web domain? Or, is a sub-domain or new domain needed?</summary><br />
-TBD</details>
+Running Chapter within a sub-directory / sub-path of an existing website will not be initially supported. A sub-domain, like  chapter.freecodecamp.org, is the expected configuration. </details>
 
 ## Setup
 
@@ -75,8 +75,8 @@ A best-effort at support will be provided by our development community volunteer
 ## Post-setup
 <details>
 <summary>How is the Chapter application kept up to date?</summary><br />
-TBD</details>
+_Chapter_ will tag minor and major releases which can be deployed by a series of manual steps by your _organization's_ IT staff / _owner_ on a schedule they define.</details>
 
 <details>
-<summary>Why are our emails going to into recipients' spam folders?</summary><br />
-TBD</details>
+<summary>Why are our **Chapter** _instance's_ emails going to into recipients' spam folders?</summary><br />
+The most common reason for spam is a mis-configured validation records. This typically involves adding DNS records, such as SPF and DKIM. The email service your using to relay email should have documentation on how to properly setup these records to avoid spam folders.</details>
