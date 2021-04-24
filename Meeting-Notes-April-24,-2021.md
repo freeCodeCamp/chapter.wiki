@@ -21,7 +21,7 @@ Before you dive into the notes, please make sure you have read the following:
 * Oliver added RenovateBot has been added to keep the 3rd-party packages up to date.
 * Oliver has worked on the testing and linting tools to ensure things are stable for contributors.
 * [Jonathan Seubert got the email resolver roughed in](https://github.com/freeCodeCamp/chapter/pull/428). It will still need authorization and testing, but it works well enough to send an email. He hopes to shift work more on the front-end of the application.
-* The [contributing docs have been updated to include GitPod and Windows / WSL shell options]. (https://github.com/freeCodeCamp/chapter/pull/580). A [troubleshooting document](https://github.com/freeCodeCamp/chapter/issues/471) has been proposed.
+* The [contributing docs have been updated to include GitPod and Windows / WSL shell options](https://github.com/freeCodeCamp/chapter/pull/580).
 * Fran has added a skeleton for the public-front end pages seen seen in the [Figma documents](https://www.figma.com/proto/q7DikyL3N0c4CUWxHNa97i/Chapter-Prototype?node-id=1%3A2&scaling=scale-down).
 * Most of the admin pages are rendering a basic page too.
 * The [password-less email authentication is roughed in by Patrick](https://github.com/freeCodeCamp/chapter/pull/464). Fran has done more work on wiring this into the rest of the application.
@@ -33,6 +33,7 @@ Before you dive into the notes, please make sure you have read the following:
 * Fran plans to work on wiring in the authentication today
 * Fran said the data is mostly fetched into the application pages and other contributors can take that data and work on implementing the UI.
 * The workflow is mostly mapped out in the [Figma doc by Ayotomide Oladipo](https://www.figma.com/file/ehgBfxoLKrlSZH0uftD6dA/Chapter-Trial?node-id=0%3A1)
+* Jim will continue to improve the contributing documentation and we'll add a [TROUBLESHOOTING.md file to help with errors for third-party tools like Docker and WSL](https://github.com/freeCodeCamp/chapter/issues/471). 
 * We'll start using Chakra UI and start replacing the Material UI. Fran suggested we shouldn't delay other tasks, but we will plan to remove Material UI from the application before the MVP so it doesn't bloat the code base.
 
 ## Next Meeting
