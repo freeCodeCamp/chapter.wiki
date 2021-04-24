@@ -1,6 +1,7 @@
 ### Documentation Topics
 
-* [_Chapter's_ Vision](https://github.com/freeCodeCamp/chapter/wiki/Vision)
+* [Contributing to _Chapter_](https://github.com/freeCodeCamp/chapter/blob/master/CONTRIBUTING.md)
+* [About _Chapter_](https://github.com/freeCodeCamp/chapter/blob/master/CONTRIBUTING.md) and [_Chapter's_ Vision](https://github.com/freeCodeCamp/chapter/wiki/Vision)
 * [_Owner_ FAQs](https://github.com/freeCodeCamp/chapter/wiki/Owner-FAQs)
 * [_Administrator_ FAQs](https://github.com/freeCodeCamp/chapter/wiki/Administrator-FAQs)
 
