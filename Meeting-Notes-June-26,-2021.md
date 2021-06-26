@@ -14,7 +14,7 @@ Before you dive into Chapter, please make sure to read the following:
 * [Jacob Bogers](https://github.com/jacobbogers)
 
 ## Project Updates
-* Quincy wants to demo the **Chapter** application at the [upcoming _freeCodeCamp Submit_ on July 1, 2021](https://www.linkedin.com/events/6814236537761468416/).  Olivier will do a "Golden Path" demo to show a rough idea of what Chapter will look like.
+* Quincy wants to demo the **Chapter** application at the [upcoming _freeCodeCamp Summit_ on July 1, 2021](https://www.linkedin.com/events/6814236537761468416/).  Olivier will do a "Golden Path" demo to show a rough idea of what Chapter will look like.
 * Fran has made process on workflows for the _user_, _admin_, and _organizer_, as he outlined in the ["Golden Path" issue](https://github.com/freeCodeCamp/chapter/issues/445#issuecomment-867204757) with a list of workflow tasks.
 * Fran has implemented RSVPs and wait-listing (via [rsvps.on_waitlist](https://freecodecamp.github.io/chapter/tables/rsvps.html))
 * The [iCal RSVP feature](https://github.com/freeCodeCamp/chapter/issues/436) is not fully implemented, but it is based on the [iCal specification](https://datatracker.ietf.org/doc/html/rfc5545), which is commonly supported.
@@ -33,7 +33,7 @@ Before you dive into Chapter, please make sure to read the following:
 * [On chat](https://chat.freecodecamp.org/channel/chapter), Jim mentioned that he can [re-generate the database schema](https://github.com/freeCodeCamp/chapter/issues/54#issuecomment-799653569) and push it to the [GitHub pages subdomain](https://freecodecamp.github.io/chapter/).
 
 ## Next Steps
-Oliver and Quincy will demo **Chapter** at the [upcoming freeCodeCamp Submit on July 1, 2021].
+Oliver and Quincy will demo **Chapter** at the [upcoming freeCodeCamp Summit on July 1, 2021](https://www.linkedin.com/events/6814236537761468416/).
 
 ## Next Meeting
 Quincy will share an invite on the [_Chapter_ chat channel](https://chat.freecodecamp.org/channel/chapter) for the next meeting once we establish another meeting is warranted.
