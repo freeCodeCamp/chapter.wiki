@@ -7,6 +7,7 @@
 
 ### Meeting Notes
 
+* [June 26, 2021](https://github.com/freeCodeCamp/chapter/wiki/Meeting-Notes-June-26,-2021)
 * [April 24, 2021](https://github.com/freeCodeCamp/chapter/wiki/Meeting-Notes-April-24,-2021)
 * [March 6, 2021](https://github.com/freeCodeCamp/chapter/wiki/Meeting-Notes-March-6,-2021)
 * [November 7, 2020](https://github.com/freeCodeCamp/chapter/wiki/Meeting-Notes-November-7,-2020)
