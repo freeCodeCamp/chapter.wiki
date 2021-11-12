@@ -18,3 +18,17 @@ This means it's typically not possible, or practical, to import _members_ to a _
 
 _Users_ will need to validate their email address as sign up, which will also provide a basic mechanism to filter out some fake registrations.
 </details>
+
+<details>
+<summary>How does an administrator differ from the organizer or owner roles?</summary><br />
+
+The _administrator_ role has less permissions than the [_owner_](https://github.com/freeCodeCamp/chapter/wiki/Owner-FAQs), but more permissions than an _organizers_.
+
+Administrators are effectively "super-organizers". They will be able to create new chapters, invite or disable organizers to chapters, and they can perform all functions of the organizers.
+
+An _administrator_ cannot invite or disable other _administrators_, which is a feature of the _owner_ role.
+
+_Organizers_ will be limited to functions within the _chapter_(s) to which they are granted oversight.
+
+</details>
+
