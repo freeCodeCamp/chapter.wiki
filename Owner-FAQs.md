@@ -82,6 +82,18 @@ When organizers do their initial install of Chapter, they will configure this as
 <summary>Is there technical support?</summary><br />
 
 A best-effort at support will be provided by our development community volunteers at [the Chapter project's "Issues" queue](https://github.com/freeCodeCamp/chapter/issues).</details>
+</details>
+
+<details>
+<summary>How does an owner differ from an administrator?</summary><br />
+
+Each instance will have only one _owner_ and this role will have the ability to perform anything functions within the _instance_. 
+
+The owner will be a "super-administrator" in that they will be able to change _instance_-level configuration, such as integration keys for 3rd party services, inviting or disabling __administrators, .
+
+ The administrators will not be able to add other administrators or impact the 
+</details>
+
 
 ## Post-setup
 <details>
