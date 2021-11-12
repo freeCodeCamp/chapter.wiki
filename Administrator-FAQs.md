@@ -5,8 +5,10 @@
 _Users_ with the _role_ of _administrator_ on an _instance_ of **Chapter** can use the admin dashboard to setup _chapters_ and _organizers_.</details>
 
 <details>
-<summary>Can our existing _members_ from Meetup.com, Facebook, etc be imported into Chapter?</summary><br />
-Most event services purposely do not allow for exporting your _users_' details, which is one of the reasons we're building **Chapter**.  This means it's often not possible, or practical, to import _members_ to a _chapter_. That said, the easiest way to invite _users_ to **Chapter** is to use your existing platform's contact / messaging tool to let _members_ know to sign up for your instance of **Chapter**.</details>
+<summary>Can our existing members from Meetup.com, Facebook, etc be imported into Chapter?</summary><br />
+Most event services do not allow for exporting your _users_' details, which is one of the reasons we're building **Chapter**.
+
+This means it's typically not possible, or practical, to import _members_ to a _chapter_. That said, the easiest way to invite _users_ to **Chapter** is to use your existing platform's contact / messaging tool, or else bulk email, to let _members_ know to sign up for your instance of **Chapter**.</details>
 
 <details>
 <summary>How do we deal with fake accounts or blocking abusive users?</summary><br />
