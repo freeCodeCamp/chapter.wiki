@@ -106,7 +106,7 @@ You can host thousands of chapters on a single server. You can have millions of 
 
 ## So Chapter is really free?
 
-Yes. We are building it so our nonprofit can use it. Some other nonprofits are using it to. It's not limited to nonprofits, of course. Anyone can use it for free. 
+Yes. We are building it so our nonprofit can use it. Some other nonprofits are using it too. It's not limited to nonprofits, of course. Anyone can use it for free. 
 
 There is no paid tier. There are no advertisements. Your organization gets the same tool we're using.
 
