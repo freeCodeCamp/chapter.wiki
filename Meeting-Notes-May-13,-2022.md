@@ -6,8 +6,8 @@ Before you dive into Chapter, please make sure to read the following:
 * [Quincy Larson](https://github.com/quincylarson) - Dallas, TX USA
 * [Oliver Eyton-Williams](https://github.com/ojeytonwilliams) - Brussels, Belgium - Full-time with freeCodeCamp and some time is now allocated to _Chapter_
 * [Jim Ciallella](https://github.com/allella) - Greenville, SC USA
-[Nick Carrigan](https://github.com/nhcarrigan) - Vancouver, WA USA - full-time with freeCodeCamp for a few months and is mostly working on other fCC projects
-* [Tom Mondloch](https://github.com/moT01) - Wisconsin USA - works with the learn platform and curriculum 
+* [Tom Mondloch](https://github.com/moT01) - Wisconsin USA - works with the learn platform and curriculum
+* Naomi Carrigan - Vancouver, WA USA - works with fCC on curriculum
 * [Muhammed Mustafa](https://github.com/Sboonny) - India 
 * [Devin Lane](https://github.com/DevinCLane) - San Francisco, CA USA - Dev and Musician
 * [Christopher Ehrlich](https://github.com/c-ehrlich) - Vienna, Austria
@@ -17,8 +17,6 @@ Before you dive into Chapter, please make sure to read the following:
 * Eliot Sanford techieEliot Jackson, Mississippi USA - Leads fCC Study Group and Developer
 * Illenia Magoni - works with fCC
 * Ismail Tlemcani
-* Naomi Carrigan - Vancouver, WA USA - works with fCC on cirriculum
-
 ## Project Updates
 * Quincy talked about the desire to make it each for meetup groups, like freeCodeCamp study groups, to coordinate events. In the case of fCC, this could be thousands and the cost of hosting these on other platforms isn't sustainable for fCC and many other organizations around the world.
 * The user interface (UI) is in good shape and there aren't any major gaps in the UI.
@@ -37,4 +35,5 @@ Before you dive into Chapter, please make sure to read the following:
 * We talked a good deal about updating calendars, like Google Calendar, automatically using a .ics file.  We have [previous research that suggests Meetup.com and Eventbrite .ics files do not update calendars](https://github.com/freeCodeCamp/chapter/issues/436#issuecomment-1126278885) when an event changes, or when a new .ics file is sent. However, [Google Calendar uses a `METHOD:REQUEST` version of the .ics files](https://github.com/freeCodeCamp/chapter/issues/436#issuecomment-1126278885) that does automatically update events on a Google Calendar when an updated .ics file is received in a Gmail inbox.
 * Quincy suggested about 90% of freeCodeCode newsletter recipients use Google / Gmail and he believes a focus on Google Calendar API is warranted and he shared concerns about if the [.ics/iCal/webcal file direction](https://github.com/freeCodeCamp/chapter/issues/436) is the most usable and reliable way to keep calendars up to date.
 * The fCC team talked about trimming the initial scope of [role-based](https://github.com/freeCodeCamp/chapter#terminology) authentication to lighten the MVP. The _organizer_ role may not be implemented until later to cut down on the somewhat duplicate needs of _owners_, _administrators_, and _organizers_
-
+* The target it to have an slimmed-down MVP application that 5 or 10 selected freeCodeCamp chapters can test out by the summer.
+* Any future meetings will be announced on [chat](https://chat.freecodecamp.org/channel/chapter/thread/tNYS6w436fjsgwai2) if/when they are necessary.
