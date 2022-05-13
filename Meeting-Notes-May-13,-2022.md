@@ -29,3 +29,12 @@ Before you dive into Chapter, please make sure to read the following:
 * Thanks to gikf (sanity on chat) and Oliver for getting the [schema up to date](https://opensource.freecodecamp.org/chapter/
 )
 * There's currently [no user interface for banning users](https://github.com/freeCodeCamp/chapter/issues/98) and Tom asked if this is an MVP label
+
+## Review of Issues
+* The Demo video features were pushed to the [Roadmap](https://github.com/freeCodeCamp/chapter/issues?q=label%3ARoadmap+is%3Aclosed) issues
+* We moved the Search feature to the Roadmap since there will initially be about 10 fCC chapters testing the first iteration of the application.
+* Issues on the Roadmap are for future consideration, after the MVP and we will re-open those issue as needed.
+* We talked a good deal about updating calendars, like Google Calendar, automatically using a .ics file.  We have [previous research that suggests Meetup.com and Eventbrite .ics files do not update calendars](https://github.com/freeCodeCamp/chapter/issues/436#issuecomment-1126278885) when an event changes, or when a new .ics file is sent. However, [Google Calendar uses a `METHOD:REQUEST` version of the .ics files](https://github.com/freeCodeCamp/chapter/issues/436#issuecomment-1126278885) that does automatically update events on a Google Calendar when an updated .ics file is received in a Gmail inbox.  
+* Quincy suggested a focus on Google Calendar API as the iCal/webcal method may not consistently work as expected
+* [Role-based](https://github.com/freeCodeCamp/chapter#terminology) authentication will be slimmed down a bit for the MVP. The _organizer_ role may not be implemented until later to cut down on the somewhat duplicate needs of _owners_, _administrators_, and _organizers_
+
