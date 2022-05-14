@@ -13,12 +13,12 @@ Before you dive into Chapter, please make sure to read the following:
 * [Christopher Ehrlich](https://github.com/c-ehrlich) - Vienna, Austria
 * [Rafael D. Hernandez](https://github.com/RafaelDavisH) - Virginia, USA - works with fCC on Spanish translations
 * [Phil Sawatsky](https://github.com/philsawa) - Woodstock, Ontario Canada
-* Brad Taniguchi - Los Angeles - Typescript developer
+* Brad Taniguchi - Los Angeles, California USA - Typescript developer
 * Eliot Sanford techieEliot Jackson, Mississippi USA - Leads fCC Study Group and Developer
 * Illenia Magoni - works with fCC
 * Ismail Tlemcani
 ## Project Updates
-* Quincy talked about the desire to deploy **Chapter** to serve meetup groups, like freeCodeCamp (fCC) study groups, to decrease the cost and friction of coordinate events. In the case of fCC, this could be thousands of groups and the cost of hosting these on traditional platforms isn't sustainable for fCC or many other organizations around the world.
+* Quincy talked about the desire to deploy **Chapter** to serve meetup groups, like freeCodeCamp (fCC) study groups, to decrease the cost and friction of coordinating events. In the case of fCC, this could become thousands of study groups and the cost of hosting these on traditional platforms isn't sustainable for fCC or many other organizations around the world.
 * Oliver said the user interface (UI) is in good shape and there aren't any major gaps in the UI.
 * The authentication libraries are in place, but the application has yet to implemented authorization (roles and permissions).
 * The [MVP Issues](https://github.com/freeCodeCamp/chapter/issues?q=is%3Aissue+is%3Aopen+label%3AMVP) are up-to-date and provide a solid list of issues for contributors to review.
