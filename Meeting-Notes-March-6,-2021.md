@@ -21,7 +21,7 @@ Before you dive into the notes, please make sure you have read the following:
 * We need to get Chapter moving again to prepare for the return to in-person meetup events around the globe.
 * The [Data Science curriculum](https://www.freecodecamp.org/news/building-a-data-science-curriculum-with-advanced-math-and-machine-learning/) is outlined. Donations that will be matched by donor [Darrell Silver](https://twitter.com/darrellsilver).
 * The [Localization of freeCodeCamp into Spanish and Chinese](https://www.freecodecamp.org/news/world-language-translation-effort/) is now live. And soon dozens of additional languages will follow.
-* fCC launched its own [self-hosted community chat server](https://www.freecodecamp.org/news/introducing-freecodecamp-chat/).
+* fCC launched its own [self-hosted community chat server](https://www.freecodecamp.org/news/introducing-freecodecamp-chat/). (UPDATE: This was later switched back to [Discord](https://discord.gg/QbQd7BpaaH) in mid-2022)
 * Olivier couldn't make it, but he's been working to restore the fCC [Dev Docs](https://devdocs.io) and will remain available for Chapter work.
 
 ## Project Updates
