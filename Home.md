@@ -25,4 +25,4 @@
 * [November 15, 2019](https://github.com/freeCodeCamp/chapter/wiki/Meeting-Notes-November-15,-2019)
 * [October 20, 2019](https://github.com/freeCodeCamp/chapter/wiki/Meeting-Notes-October-20,-2019)
 
-If you see any typos, or want to expand the documentation, then please create a [GitHub issue](https://github.com/freeCodeCamp/chapter/issues) and/or reach out on [_Chapter_ chat channel](https://chat.freecodecamp.org/channel/chapter).
+If you see any typos, or want to expand the documentation, then please create a [GitHub issue](https://github.com/freeCodeCamp/chapter/issues) and/or reach out on [_Chapter_ chat channel](https://discord.gg/QbQd7BpaaH).
