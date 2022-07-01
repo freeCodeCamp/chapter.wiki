@@ -51,11 +51,11 @@ Before you dive into the notes, please make sure you have read the following:
 * Jim asked Tom for help with updating the Docker docs since some developers use Docker only for Postgres, others aren't using it and are running local services, while others are using Docker on different operating systems. Tom won't be available until the following weekend. 
 
 ## Chat
-* [freeCodeCamp now has a self-hosted community chat server](https://www.freecodecamp.org/news/introducing-freecodecamp-chat/).
+* [freeCodeCamp now has a self-hosted community chat server](https://www.freecodecamp.org/news/introducing-freecodecamp-chat/). (UPDATE: This was later switched back to [Discord](https://discord.gg/QbQd7BpaaH) in mid-2022)
 * Quincy asked for a vote on moving away from Discord and everyone who voted was in favor.
-* Quincy will create the new channel on [chat.freecodecamp.org](https://chat.freecodecamp.org) later today (March 6th).
+* Quincy will create the new channel on [chat.freecodecamp.org](https://chat.freecodecamp.org) later today (March 6th). (UPDATE: This was later switched back to [Discord](https://discord.gg/QbQd7BpaaH) in mid-2022)
 * Quincy will pin a message to Discord directing everyone to the new chat tool.
 * The old Discord will not be deleted.
 
 ## Next Meeting
-Quincy will share an invite on the [Chapter chat channel](https://chat.freecodecamp.org/channel/chapter) for the next meeting at the same time once we establish another meeting is warranted.
+Quincy will share an invite on the [Chapter chat channel](https://chat.freecodecamp.org/channel/chapter) for the next meeting at the same time once we establish another meeting is warranted. (UPDATE: This was later switched back to [Discord](https://discord.gg/QbQd7BpaaH) in mid-2022)
