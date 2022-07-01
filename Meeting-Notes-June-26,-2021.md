@@ -30,10 +30,10 @@ Before you dive into Chapter, please make sure to read the following:
 * RSVPs are currently public, but we may allow for a _user_ to set a personal privacy flag to obscure some of their info.  Or, perhaps the _organizer_ would set the _event_ or _chapter_ so RSVPs aren't public to the internet.
 * Also, we may want waitlist and invite-only lists to not show a _user_'s information until they are confirmed.
 * We agreed that an _instance_ of Chapter will have one organization, at least for now, and that we wouldn't focus too much on private / ["paywall" instances](https://github.com/freeCodeCamp/chapter/issues/445#issuecomment-853510547), at least for the [MVP](https://github.com/freeCodeCamp/chapter/projects/1)
-* [On chat](https://chat.freecodecamp.org/channel/chapter), Jim mentioned that he can [re-generate the database schema](https://github.com/freeCodeCamp/chapter/issues/54#issuecomment-799653569) and push it to the [GitHub pages subdomain](https://freecodecamp.github.io/chapter/).
+* [On chat](https://chat.freecodecamp.org/channel/chapter), Jim mentioned that he can [re-generate the database schema](https://github.com/freeCodeCamp/chapter/issues/54#issuecomment-799653569) and push it to the [GitHub pages subdomain](https://freecodecamp.github.io/chapter/). (UPDATE: The chat was later switched back to [Discord](https://discord.gg/QbQd7BpaaH) in mid-2022)
 
 ## Next Steps
 Oliver and Quincy will demo **Chapter** at the [upcoming freeCodeCamp Summit on July 1, 2021](https://www.linkedin.com/events/6814236537761468416/).
 
 ## Next Meeting
-Quincy will share an invite on the [_Chapter_ chat channel](https://chat.freecodecamp.org/channel/chapter) for the next meeting once we establish another meeting is warranted.
+Quincy will share an invite on the [_Chapter_ chat channel](https://chat.freecodecamp.org/channel/chapter) for the next meeting once we establish another meeting is warranted. (UPDATE: The chat was later switched back to [Discord](https://discord.gg/QbQd7BpaaH) in mid-2022)
