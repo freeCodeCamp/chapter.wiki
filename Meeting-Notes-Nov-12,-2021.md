@@ -28,4 +28,4 @@ Before you dive into Chapter, please make sure to read the following:
 
 
 ## Next Meeting
-Quincy will share an invite on the [_Chapter_ chat channel](https://chat.freecodecamp.org/channel/chapter) for the next meeting once we establish another meeting is warranted.
+Quincy will share an invite on the [_Chapter_ chat channel](https://chat.freecodecamp.org/channel/chapter) for the next meeting once we establish another meeting is warranted. (UPDATE: The chat was later switched back to [Discord](https://discord.gg/QbQd7BpaaH) in mid-2022)
