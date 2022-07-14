@@ -45,7 +45,7 @@ Currently, **Chapter** has no payment functionality. We may add an option for th
 
 </details>
 <details>
-<summary>Can I link my **Chapter** server with other _organizations'_ servers to help people discover our events?</summary><br />
+<summary>Can I link my Chapter server with other organizations' servers to help people discover our events?</summary><br />
 
 We are exploring ways that smaller _organizations_ could band together to have shared event directories. This isn't part of **Chapter's** initial release.
 
