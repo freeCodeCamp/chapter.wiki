@@ -32,3 +32,28 @@ _Organizers_ will be limited to functions within the _chapter_(s) to which they 
 
 </details>
 
+<details>
+<summary>Can I white-lable Chapter?</summary><br />
+
+Yes. You can replace the Chapter logo - and logos in emails - with a logo for your own organization.
+
+</details>
+<details>
+<summary>Can I charge event participants when they RSVP?</summary><br />
+
+Currently Chapter has no payment functionality. We may add an option for this in future versions.
+
+</details>
+<details>
+<summary>Can I link my Chapter server with other organizations' servers to help people discover our events?</summary><br />
+
+We are exploring ways that smaller organizations could band together to have shared event directories. This isn't part of Chapter's initial release.
+
+</details>
+<details>
+<summary>How does Chapter help my events get discovered?</summary><br />
+
+Chapter is optimized for search. Particularly Google search and Google location search.
+
+This said, Chapter isn't magic. You will still need to publicize your events and raise awareness of your Chapter with your existing members.
+</details>
